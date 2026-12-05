@@ -1,0 +1,1668 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Các dạng Bài 1 đến 5 HSG Tin 9 Hưng Yên</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f8f5; --surface:#ffffff; --surface2:#eef3ee; --ink:#17251c; --muted:#5a6b5f; --line:#d7e0d7;
+  --teal:#0f766e; --teal-dark:#115e59; --amber:#b45309; --amber-bg:#fef3c7; --red:#b91c1c;
+  --code-bg:#12211a; --code-ink:#e6f2e8;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1712; --surface:#18241c; --surface2:#1e2e23; --ink:#e8f0e9; --muted:#a7b8ab; --line:#2e4234; --teal:#2dd4bf; --teal-dark:#5eead4; --amber:#fbbf24; --amber-bg:#3a2f12; --code-bg:#0a120d; --code-ink:#e6f2e8; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+a{color:var(--teal-dark);text-decoration:underline;text-underline-offset:3px}
+button,[role="button"],select,summary{min-height:2.25rem}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px 64px}
+.hero{padding:34px 0 10px}
+.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 12px;font-weight:800;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.lead{font-size:17px;color:var(--muted);max-width:760px;margin:0 0 18px}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+@media(max-width:640px){.stat-row{grid-template-columns:1fr}}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.stat b{font-size:32px;display:block;line-height:1;color:var(--teal)}
+.stat span{font-size:13.5px;color:var(--muted)}
+.note{background:var(--amber-bg);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:14px;margin:14px 0}
+h2{font-size:24px;margin:38px 0 6px;font-weight:800;letter-spacing:-.01em}
+h2+p.sub{color:var(--muted);margin:0 0 16px;font-size:15px}
+h3{font-size:18px;margin:22px 0 8px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.bar-row{display:grid;grid-template-columns:220px 1fr 52px;gap:10px;align-items:center;padding:7px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.bar-row:last-child{border-bottom:none}
+@media(max-width:640px){.bar-row{grid-template-columns:1fr 52px}.bar-track{grid-column:1/-1}}
+.bar-track{background:var(--surface2);border-radius:99px;height:14px;overflow:hidden}
+.bar-fill{height:100%;background:var(--teal);border-radius:99px}
+.bar-fill.mid{background:#d97706}.bar-fill.low{background:#94a89a}.bar-fill.zero{background:transparent;border:1px dashed var(--line)}
+.pct{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:9px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-weight:700}
+tr:last-child td{border-bottom:none}
+.table-scroll{overflow-x:auto;border-radius:12px}
+@media(max-width:640px){.table-scroll table{min-width:0} th,td{font-size:13px;padding:7px 8px}}
+.rank{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.rank:last-child{border-bottom:none}
+.rank-num{flex:0 0 36px;height:36px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:16px}
+.rank h3{margin:2px 0 4px;font-size:16.5px}
+.rank p{margin:0;color:var(--muted);font-size:14.5px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5}
+.fbtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:8px 16px;font-family:inherit;font-weight:600;font-size:14px;cursor:pointer;min-height:40px}
+.fbtn.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+.prob{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:12px 0;overflow:hidden}
+.prob-head{padding:16px 18px 6px}
+.prob-head .meta{font-size:12.5px;color:var(--muted);letter-spacing:.02em}
+.prob-head h3{margin:4px 0 6px;font-size:19px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.tag{font-size:12px;font-weight:600;background:var(--surface2);border:1px solid var(--line);border-radius:99px;padding:3px 10px}
+.tag.hot{background:var(--amber-bg)}
+.tech{margin:0 18px 14px;background:var(--surface2);border-radius:10px;padding:12px 14px;font-size:14.5px}
+.tech b{color:var(--teal-dark)}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:12px 18px;font-weight:700;font-size:15px;min-height:44px;display:flex;align-items:center}
+.verbatim{padding:4px 18px 18px;font-size:14.5px}
+.verbatim p{margin:8px 0}
+.verbatim ul{margin:6px 0;padding-left:22px}
+.verbatim code, code.inl{font-family:"JetBrains Mono",monospace;font-size:.92em;background:var(--surface2);padding:1px 5px;border-radius:5px}
+.verbatim table{font-size:13.5px;margin:10px 0}
+.src{font-size:12.5px;color:var(--muted);margin:0 18px 14px}
+pre{background:var(--code-bg);color:var(--code-ink);border-radius:12px;padding:16px;overflow-x:auto;font-size:13.5px;line-height:1.55}
+pre code{font-family:"JetBrains Mono",monospace;background:none;padding:0}
+.trap-list{list-style:none;padding:0;margin:0}
+.trap-list li{padding:12px 0 12px 34px;position:relative;border-bottom:1px solid var(--line)}
+.trap-list li:last-child{border-bottom:none}
+.trap-list li::before{content:"⚠";position:absolute;left:4px;top:12px}
+.day{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+@media(max-width:560px){.day{grid-template-columns:1fr}}
+.day b{color:var(--teal-dark)}
+.day p{margin:2px 0;color:var(--muted);font-size:14.5px}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+.hidden{display:none!important}
+.code-wrap{margin:0 18px 16px}
+.code-btn{background:var(--teal);color:#fff;border:1px solid var(--teal);border-radius:10px;padding:10px 18px;font-family:inherit;font-weight:700;font-size:14.5px;cursor:pointer;min-height:44px}
+.code-btn:hover{background:var(--teal-dark);border-color:var(--teal-dark)}
+.code-panel{margin-top:10px}
+.code-tools{display:flex;justify-content:flex-end;margin-bottom:6px}
+.copy-btn{background:var(--surface2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-family:inherit;font-weight:600;font-size:13px;cursor:pointer;min-height:36px}
+.code-panel pre{margin:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+<h1>Bài 1 → 5 HSG Tin 9 Hưng Yên:<br><em>dạng nào hay ra nhất?</em></h1>
+<p class="lead">Thống kê từ <strong>4 đề cấp tỉnh đã xác minh được</strong> (2021–2022, 2023–2024, 2024–2025, 2025–2026). Phần tần suất và dự đoán tính trên 12 vị trí Bài 3/4/5 — nơi quyết định giải; trang kèm nguyên văn đầy đủ <strong>cả 20 bài (đủ Bài 1–5 của 4 năm)</strong>, ý tưởng, template C++ và bẫy cần tránh. Đọc ngày 05/12/2026 từ các bản đăng lại trên Bumbii, CodeMath OJ và Vietnamson.</p>
+<div class="stat-row">
+<div class="stat"><b>4/4 đề</b><span>có xử lý chuỗi — và Bài 3 là chuỗi trong cả 4 năm, không ngoại lệ</span></div>
+<div class="stat"><b>4/4 đề</b><span>có sàng / số học và có sắp xếp (sort) — hai “trụ” luân phiên ở Bài 4 và Bài 5</span></div>
+<div class="stat"><b>0/4 đề</b><span>có quy hoạch động (DP) và đồ thị — trái ngược hẳn với các tỉnh khác</span></div>
+</div>
+<div class="note"><strong>Đọc số liệu cho đúng:</strong> tỉ lệ đếm <em>theo đề</em> — một dạng tính 1 cho một đề nếu xuất hiện ít nhất một lần trong Bài 3/4/5 của đề đó, mẫu số là 4 đề. Các năm 2022–2023, 2020–2021 trở về trước chưa tìm được bản đề cấp tỉnh nên <strong>không</strong> đưa vào thống kê. Nguyên văn trích theo bản đăng lại; những chỗ nguồn tự mâu thuẫn (ví dụ Bài 5 năm 2025–2026 ghi R ≤ 10<sup>12</sup> nhưng subtask 4 ghi R ≤ 10<sup>14</sup>) được giữ nguyên và ghi chú, không tự sửa.</div>
+</header>
+
+<h2>Tần suất các dạng — theo đề</h2>
+<p class="sub">Xếp hạng trên 4 đề Hưng Yên đã xác minh. Đây là cơ sở để xếp thứ tự ôn tập ở phần dự đoán phía dưới.</p>
+<div class="card" role="img" aria-label="Biểu đồ tần suất: xử lý chuỗi 100 phần trăm, số học sàng 100 phần trăm, sắp xếp 100 phần trăm, two pointers 50 phần trăm, greedy 50 phần trăm, prefix sum 25 phần trăm, binary search trên đáp án 25 phần trăm, DP 0 phần trăm, đồ thị 0 phần trăm">
+<div class="bar-row"><span>Xử lý chuỗi</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="pct">100%</span></div>
+<div class="bar-row"><span>Số học / sàng + đếm trên đoạn</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="pct">100%</span></div>
+<div class="bar-row"><span>Sắp xếp (sort)</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="pct">100%</span></div>
+<div class="bar-row"><span>Two pointers / binary search trên mảng đã sắp</span><div class="bar-track"><div class="bar-fill mid" style="width:50%"></div></div><span class="pct">50%</span></div>
+<div class="bar-row"><span>Greedy — tham lam là ý tưởng chính</span><div class="bar-track"><div class="bar-fill mid" style="width:50%"></div></div><span class="pct">50%</span></div>
+<div class="bar-row"><span>Prefix sum / tiền tính + truy vấn O(1)</span><div class="bar-track"><div class="bar-fill low" style="width:25%"></div></div><span class="pct">25%</span></div>
+<div class="bar-row"><span>Binary search trên đáp án (chặt nhị phân)</span><div class="bar-track"><div class="bar-fill low" style="width:25%"></div></div><span class="pct">25%</span></div>
+<div class="bar-row"><span>Quy hoạch động (DP)</span><div class="bar-track"><div class="bar-fill zero" style="width:100%"></div></div><span class="pct">0%</span></div>
+<div class="bar-row"><span>Đồ thị / BFS–DFS</span><div class="bar-track"><div class="bar-fill zero" style="width:100%"></div></div><span class="pct">0%</span></div>
+</div>
+<p class="sub" style="margin-top:10px">Theo vị trí (12 vị trí): chuỗi 5/12 (41,7%) · sàng/số học 4/12 (33,3%) · sort 4/12 (33,3%) · prefix sum 2/12 · two pointers 2/12 · greedy 2/12 · binary search trên đáp án 1/12 · DP 0 · đồ thị 0. Một bài có thể mang nhiều tag nên tổng vượt 100%.</p>
+
+<h2>Mẫu hình theo từng vị trí</h2>
+<p class="sub">Bài 1 luôn là công thức / điều kiện if tính O(1); Bài 2 thường là duyệt mảng một vòng (hai ngoại lệ: Tổng K dùng sort, Đếm số chính phương dùng căn nguyên). Bài 3 “đóng đinh” là chuỗi. Bài 4 và Bài 5 đổi chỗ hai trụ sàng và sort theo cặp năm.</p>
+<div class="table-scroll"><table>
+<tr><th>Vị trí</th><th>2021–2022</th><th>2023–2024</th><th>2024–2025</th><th>2025–2026</th></tr>
+<tr><td><strong>Bài 1</strong></td><td>Thuê pin (công thức theo ngưỡng 500 km)</td><td>Số chẵn (đếm chẵn trên đoạn [L, R])</td><td>Tam giác (kiểm tra 3 góc, phân loại)</td><td>Vườn nhãn (hình vuông lớn nhất trong chữ nhật)</td></tr>
+<tr><td><strong>Bài 2</strong></td><td>Trượt giải (max điểm &lt; k)</td><td>Số nhỏ nhất (số lẻ nhỏ nhất &gt; K)</td><td>Tổng k (sort + tổng tiền tố)</td><td>Đếm số chính phương (căn nguyên, đếm trên đoạn tới 10<sup>18</sup>)</td></tr>
+<tr><td><strong>Bài 3</strong></td><td>Cắt xâu (chuỗi + greedy)</td><td>Đếm từ (chuỗi)</td><td>Đếm số trong xâu (chuỗi)</td><td>Bia đá Xích Đằng (chuỗi, palindrome)</td></tr>
+<tr><td><strong>Bài 4</strong></td><td>Số phong phú (sàng)</td><td>Tổng các ước số (sàng)</td><td>Chênh lệch nhỏ nhất (sort + two pointers)</td><td>Khu rừng phi lao (sort + binary search đáp án)</td></tr>
+<tr><td><strong>Bài 5</strong></td><td>Tìm vị trí (sort + prefix sum)</td><td>Cặp số chẵn lẻ (xâu chữ số + sort)</td><td>Số siêu nguyên tố (sàng/đếm tới 10<sup>12</sup>)</td><td>Mã số Phố Hiến (segmented sieve)</td></tr>
+</table></div>
+<div class="note">Nếu chu kỳ 2 năm tiếp tục, 2026–2027 có thể quay lại <strong>Bài 4 = sàng/số học, Bài 5 = sort</strong> — nhưng đây chỉ là giả thuyết từ 4 điểm dữ liệu, không phải quy luật đã xác nhận.</div>
+
+<h2>Bài 1 &amp; Bài 2 — phần điểm chắc tay</h2>
+<p class="sub">Cả 4 năm, Bài 1 đều giải bằng một công thức hoặc vài câu lệnh if — không vòng lặp nặng. Bài 2 khó hơn một chút nhưng vẫn là các kỹ thuật nền: duyệt mảng một vòng tìm max/min có điều kiện, hoặc đếm trên đoạn bằng công thức. Điểm Bài 1–2 cộng lại không nhỏ (2025–2026 là 5 + 5 = 10/20 điểm), nên đây là phần phải ăn trọn trước.</p>
+<div class="card">
+<div class="rank"><div class="rank-num">1</div><div><h3>Bài 1 — công thức O(1) / if, 4/4 đề</h3><p>Thuê pin: tiền = X nếu N ≤ 500, ngược lại X + (N − 500) × Y. Số chẵn: đáp án = R/2 − (L−1)/2. Tam giác: tổng 3 góc ≠ 180 → KHONG, rồi xét góc lớn nhất. Vườn nhãn: diện tích = min(a, b)<sup>2</sup> — riêng a = b thì in 1 theo đúng đề. Bẫy chung: quên trường hợp đặc biệt và tràn số (kết quả tới 10<sup>18</sup> → <code class="inl">long long</code>).</p></div></div>
+<div class="rank"><div class="rank-num">2</div><div><h3>Bài 2 — duyệt mảng một vòng, 2/4 đề</h3><p>Trượt giải: max của các a<sub>i</sub> &lt; k, không có thì −1. Số nhỏ nhất: số lẻ nhỏ nhất mà &gt; K (chú ý “lớn hơn”, không phải “lớn hơn hoặc bằng”), không có thì −1. Cả hai chỉ cần một vòng lặp và một biến nhớ.</p></div></div>
+<div class="rank"><div class="rank-num">3</div><div><h3>Bài 2 nâng độ khó — sort hoặc căn nguyên, 2/4 đề</h3><p>Tổng k (2024–2025): sắp xếp tăng dần rồi cộng dồn — tổng của t số nhỏ nhất là nhỏ nhất có thể, nên chọn được nhiều số nhất khi tổng tiền tố còn ≤ k; k &lt; 0 thì in −1. Đếm số chính phương (2025–2026): đáp án = ⌊√R⌋ − ⌊√(L−1)⌋ với R tới 10<sup>18</sup> — căn nguyên phải hiệu chỉnh sau <code class="inl">sqrt</code> kẻo sai ở số lớn.</p></div></div>
+</div>
+
+<h2>Dự đoán 2026–2027 — Top 8 dạng cho Bài 4 &amp; Bài 5</h2>
+<p class="sub">Căn cứ: thống kê 4 đề Hưng Yên + mẫu hình luân phiên + xu hướng tỉnh khác. Bài 3 gần như chắc chắn vẫn là chuỗi; hạng 1 dưới đây là vì chuỗi có thể “tràn” lên Bài 4/5 như Cặp số chẵn lẻ từng là Bài 5.</p>
+<div class="card">
+<div class="rank"><div class="rank-num">1</div><div><h3>Xử lý chuỗi nâng cao — xâu chữ số, palindrome, đếm/đối sánh mẫu</h3><p>4/4 đề; Bài 3 luôn là chuỗi; Bài 5 năm 2023–2024 đã là xâu chữ số; tỉnh khác (Đắk Lắk) cũng ra chuỗi ở Bài 4.</p></div></div>
+<div class="rank"><div class="rank-num">2</div><div><h3>Sàng / số học + đếm trên đoạn — tới 10<sup>12</sup>, segmented sieve</h3><p>4/4 đề; là 1 trong 2 trụ của Bài 4/5; theo chu kỳ 2 năm thì 2026–2027 tới lượt Bài 4 là sàng.</p></div></div>
+<div class="rank"><div class="rank-num">3</div><div><h3>Sắp xếp + two pointers / binary search trên mảng đã sắp</h3><p>Sort 4/4 đề; two pointers/binary search xuất hiện 2 năm gần nhất liên tiếp và đang là xu hướng mạnh ở tỉnh khác.</p></div></div>
+<div class="rank"><div class="rank-num">4</div><div><h3>Sắp xếp + prefix sum — tổng khoảng cách, tổng trên đoạn</h3><p>Đã ra ở Bài 5 năm 2021–2022; vừa sức ra đề, chấm subtask rõ ràng; tỉnh khác ra rất nhiều.</p></div></div>
+<div class="rank"><div class="rank-num">5</div><div><h3>Binary search trên đáp án (chặt nhị phân)</h3><p>Mới ra lần đầu ở Bài 4 năm 2025–2026 — dạng “mới nổi”; cực kỳ phổ biến ở tỉnh khác 2025–2026 (Hà Nội Bài 5 Bắn súng, Cần Thơ Bài 5 Tiết kiệm).</p></div></div>
+<div class="rank"><div class="rank-num">6</div><div><h3>Greedy + sắp xếp — chọn k phần tử, sắp xếp trong đoạn</h3><p>2/4 đề với vai trò ý tưởng chính; là tag phổ biến nhất ở Bài 4/5 các tỉnh khác 2025–2026.</p></div></div>
+<div class="rank"><div class="rank-num">7</div><div><h3>DP 1D / chia dãy / dãy con</h3><p>0/4 đề Hưng Yên — nhưng là dạng Bài 4/5 phổ biến nhất ở tỉnh khác. Khả năng “luân phiên” đưa DP vào sau 4 năm vắng mặt là có thật.</p></div></div>
+<div class="rank"><div class="rank-num">8</div><div><h3>Đếm số theo chữ số / DP chữ số, hoặc biến thể sàng tới 10<sup>18</sup></h3><p>Hưng Yên đã ra 2 bài đếm tới 10<sup>12</sup> liên tiếp ở Bài 5, nên biến thể “đếm số thỏa điều kiện chữ số” là bước tiếp theo hợp lý.</p></div></div>
+</div>
+<h2>20 bài nguyên văn — đủ Bài 1 đến 5 của 4 năm</h2>
+<p class="sub">Bấm “Xem nguyên văn đề” ở từng bài để đọc toàn bộ lời dẫn, dữ liệu vào/ra, ví dụ và subtask — giữ nguyên chữ của bản đăng lại, kể cả những chỗ nguồn viết chưa chuẩn. Phần “Kỹ thuật” là phân tích, không thuộc đề gốc. Ở cuối mỗi bài có nút “Code mẫu (C++)” mở lời giải mẫu tương ứng — tất cả code mẫu đều dùng <code class="inl">freopen(...)</code> mở đúng file <code class="inl">.INP</code> / <code class="inl">.OUT</code> của bài và mảng 1 chiều tĩnh khai báo toàn cục, không dùng <code class="inl">vector</code>.</p>
+<div class="filters" role="group" aria-label="Lọc bài theo vị trí">
+<button class="fbtn active" data-f="all">Tất cả 20 bài</button>
+<button class="fbtn" data-f="b1">Bài 1</button>
+<button class="fbtn" data-f="b2">Bài 2</button>
+<button class="fbtn" data-f="b3">Bài 3</button>
+<button class="fbtn" data-f="b4">Bài 4</button>
+<button class="fbtn" data-f="b5">Bài 5</button>
+<button class="fbtn" data-f="chuoi">Dạng chuỗi</button>
+<button class="fbtn" data-f="sang">Dạng sàng / số học</button>
+<button class="fbtn" data-f="sort">Dạng sort</button>
+</div>
+<div id="probs">
+
+<!-- 2025-2026 B1 -->
+<article class="prob" data-cat="b1">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2025–2026 · BÀI 1 · 5,0 ĐIỂM · FILE VUON.*</div>
+<h3>Vườn nhãn</h3>
+<div class="tags"><span class="tag">Công thức O(1)</span><span class="tag">Trường hợp đặc biệt a = b</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> hình vuông lớn nhất cắt ra từ hình chữ nhật có cạnh bằng min(a, b) nên diện tích là min(a, b)<sup>2</sup>; riêng trường hợp a = b đề yêu cầu in 1. <b>Bẫy:</b> a, b tới 10<sup>9</sup> nên diện tích tới 10<sup>18</sup> — phải dùng <code class="inl">long long</code>; quên trường hợp a = b là mất trọn bài.</div>
+<p class="src">Nguồn đăng lại: <a href="https://bumbii.tech/hoc-sinh-gioi/thcs/2025-2026/hung-yen/">Bumbii — HSG Hưng Yên 2025–2026</a> (đọc 05/12/2026).</p>
+<details><summary>Xem nguyên văn đề — Vườn nhãn</summary><div class="verbatim">
+<p>Bác Kim có một khu vườn hình chữ nhật có kích thước hai chiều <strong>a</strong> và <strong>b</strong> (đơn vị: <strong>mét</strong>). Bác muốn lấy ra từ khu vườn ban đầu một mảnh vườn hình vuông có diện tích lớn nhất để trồng nhãn.</p>
+<p><strong>Yêu cầu:</strong> Hãy giúp bác Kim tính <strong>diện tích</strong> của mảnh vườn hình vuông được lấy ra.</p>
+<p>Trường hợp mảnh vườn của bác Kim đã vuông thì in ra số 1.</p>
+<p><strong>Dữ liệu vào từ tệp <code>VUON.INP</code>:</strong> Một dòng duy nhất gồm hai số nguyên dương <strong>a</strong> và <strong>b</strong> (1 ≤ <strong>a</strong>, <strong>b</strong> ≤ 10<sup>9</sup>) phân biệt với nhau bởi một dấu cách.</p>
+<p><strong>Kết quả ghi ra tệp <code>VUON.OUT</code>:</strong> Một số nguyên dương là kết quả của bài toán.</p>
+<p><strong>Subtask:</strong></p>
+<ul>
+<li>Subtask 1 (70% số điểm): 1 ≤ a, b ≤ 10<sup>6</sup></li>
+<li>Subtask 2 (30% số điểm): Không có ràng buộc gì thêm.</li>
+</ul>
+<p><strong>Ví dụ</strong> <em>(Mỗi dòng trong bảng sau là một test độc lập)</em>:</p>
+<table><tr><th>VUON.INP</th><th>VUON.OUT</th></tr>
+<tr><td><code>6 4</code></td><td><code>16</code></td></tr>
+<tr><td><code>20 20</code></td><td><code>1</code></td></tr>
+<tr><td><code>12 18</code></td><td><code>144</code></td></tr></table>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+int main() {
+    freopen("VUON.INP", "r", stdin);
+    freopen("VUON.OUT", "w", stdout);
+
+    long long a, b;
+    if (!(cin &gt;&gt; a &gt;&gt; b)) return 0;
+    if (a == b) {              // vuon da vuong: in 1 theo dung de
+        cout &lt;&lt; 1;
+        return 0;
+    }
+    long long c = min(a, b);   // canh hinh vuong lon nhat
+    cout &lt;&lt; c * c;             // c toi 1e9 nen c*c toi 1e18: dung long long
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2025-2026 B2 -->
+<article class="prob" data-cat="b2">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2025–2026 · BÀI 2 · 5,0 ĐIỂM · FILE DEMCP.*</div>
+<h3>Đếm số chính phương</h3>
+<div class="tags"><span class="tag">Căn nguyên (isqrt)</span><span class="tag">Đếm trên đoạn</span><span class="tag">R tới 10<sup>18</sup></span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> số lượng số chính phương không vượt quá X là ⌊√X⌋, nên đáp án = ⌊√R⌋ − ⌊√(L−1)⌋. Căn nguyên tính bằng <code class="inl">sqrt</code> trên <code class="inl">long double</code> rồi hiệu chỉnh tăng/giảm 1 (so sánh bằng phép chia để tránh tràn khi bình phương). <b>Bẫy:</b> dùng <code class="inl">sqrt</code> double trực tiếp sẽ sai ở các số gần 10<sup>18</sup>.</div>
+<p class="src">Nguồn đăng lại: <a href="https://bumbii.tech/hoc-sinh-gioi/thcs/2025-2026/hung-yen/">Bumbii — HSG Hưng Yên 2025–2026</a> (đọc 05/12/2026).</p>
+<details><summary>Xem nguyên văn đề — Đếm số chính phương</summary><div class="verbatim">
+<p>Lê Quý Đôn (danh nhân văn hóa, quê huyện Hưng Hà, tỉnh Thái Bình nay thuộc xã Lê Quý Đôn, tỉnh Hưng Yên) là một nhà bác học có kiến thức uyên bác. Ông đã để lại một kho tàng tri thức đồ sộ về văn chương, lịch sử, văn hóa,… Cuộc đời và sự nghiệp của ông là tấm gương về học tập cho bao thế hệ. Trong một lần ngoại khóa tìm hiểu về Lê Quý Đôn, được truyền cảm hứng, một bạn học sinh đã nghĩ ra một bài toán thú vị như sau:</p>
+<p><em>“Số chính phương là một số nguyên dương có giá trị bằng tích của hai số nguyên bằng nhau. Cho hai số nguyên dương <strong>L</strong> và <strong>R</strong>. Hãy đếm số lượng các số chính phương trong đoạn [L; R]”.</em></p>
+<p><strong>Yêu cầu:</strong> Hãy giúp bạn học sinh giải bài toán nói trên.</p>
+<p><strong>Dữ liệu vào từ tệp <code>DEMCP.INP</code>:</strong> Một dòng chứa hai số nguyên dương <strong>L</strong> và <strong>R</strong> (0 &lt; L ≤ R ≤ 10<sup>18</sup>) phân biệt với nhau bởi một dấu cách.</p>
+<p><strong>Kết quả ghi ra tệp <code>DEMCP.OUT</code>:</strong> Một số nguyên duy nhất là kết quả của bài toán.</p>
+<p><strong>Subtask:</strong></p>
+<ul>
+<li>Subtask 1 (70% số điểm): 0 &lt; L ≤ R ≤ 10<sup>6</sup>.</li>
+<li>Subtask 2 (30% số điểm): Không có ràng buộc gì thêm.</li>
+</ul>
+<p><strong>Ví dụ</strong> <em>(Mỗi dòng trong bảng sau là một test độc lập)</em>:</p>
+<table><tr><th>DEMCP.INP</th><th>DEMCP.OUT</th><th>Giải thích</th></tr>
+<tr><td><code>1 10</code></td><td><code>3</code></td><td>Từ 1 đến 10 có 3 số chính phương là 1; 4; 9.</td></tr>
+<tr><td><code>20 80</code></td><td><code>4</code></td><td>Từ 20 đến 80 có 4 số chính phương là 25; 36; 49; 64.</td></tr>
+<tr><td><code>26 30</code></td><td><code>0</code></td><td>Từ 26 đến 30 không có số chính phương nào.</td></tr></table>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+using int64 = long long;
+
+// Can nguyen: x lon nhat ma x*x &lt;= n (n toi 1e18)
+int64 isqrt_int64(int64 n) {
+    int64 r = sqrtl((long double)n);
+    while ((__int128)(r + 1) * (r + 1) &lt;= n) ++r;
+    while ((__int128)r * r &gt; n) --r;
+    return r;
+}
+
+int main() {
+    freopen("DEMCP.INP", "r", stdin);
+    freopen("DEMCP.OUT", "w", stdout);
+
+    int64 L, R;
+    if (!(cin &gt;&gt; L &gt;&gt; R)) return 0;
+    // So chinh phuong trong [L, R] = (so &lt;= R) - (so &lt; L)
+    cout &lt;&lt; isqrt_int64(R) - isqrt_int64(L - 1);
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2025-2026 B3 -->
+<article class="prob" data-cat="b3 chuoi">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2025–2026 · BÀI 3 · 4,0 ĐIỂM · FILE BIA.*</div>
+<h3>Bia đá Xích Đằng</h3>
+<div class="tags"><span class="tag hot">Chuỗi — 100%</span><span class="tag">Palindrome</span><span class="tag">Số rất lớn (so sánh bằng xâu)</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> tách từng đoạn chữ số liên tiếp; bỏ các chữ số 0 vô nghĩa ở đầu; ứng viên phải khác rỗng và đối xứng; so sánh các số rất lớn theo độ dài rồi theo thứ tự từ điển, không chuyển sang kiểu số nguyên. O(|S|). <b>Bẫy:</b> chuyển sang <code class="inl">long long</code> sẽ tràn ở subtask 3.</div>
+<p class="src">Nguồn đăng lại: <a href="https://bumbii.tech/hoc-sinh-gioi/thcs/2025-2026/hung-yen/">Bumbii — HSG Hưng Yên 2025–2026</a> (đọc 05/12/2026).</p>
+<details><summary>Xem nguyên văn đề — Bia đá Xích Đằng</summary><div class="verbatim">
+<p>Văn Miếu Xích Đằng (tọa lạc tại phường Sơn Nam, tỉnh Hưng Yên) được mệnh danh là biểu tượng của nền văn hiến và tinh thần hiếu học Hưng Yên. Nơi đây hiện còn lưu giữ 9 tấm bia đá quý giá ghi danh 161 vị đại khoa của trấn Sơn Nam xưa.</p>
+<p>Trong quá trình tu bổ và nghiên cứu văn bia, các nhà khảo cổ phát hiện một bản văn bia cổ có chứa một dòng kí tự S bí ẩn, bao gồm các kí tự chữ cái Latin và các kí tự chữ số.</p>
+<p>Theo quan niệm của người xưa, "Con số may mắn" giúp sĩ tử đỗ đạt là một số nguyên dương đối xứng lớn nhất có trong dòng kí tự đó.</p>
+<p><strong>Yêu cầu:</strong> Cho xâu kí tự S gồm các kí tự chữ cái Latin ('a'-'z', 'A'-'Z') và các kí tự chữ số ('0'-'9'). Tìm số đối xứng lớn nhất được tạo nên từ <strong>các kí tự số liên tiếp</strong> có trong xâu S, không bao gồm các chữ số "0" không có nghĩa. Nếu không có số đối xứng nào thì in ra <strong>-1</strong>.</p>
+<p><strong>Dữ liệu vào từ tệp <code>BIA.INP</code>:</strong> Một dòng duy nhất chứa xâu S (độ dài xâu S không quá 10<sup>5</sup> kí tự).</p>
+<p><strong>Kết quả ghi ra tệp <code>BIA.OUT</code>:</strong> Số đối xứng lớn nhất tìm được. Nếu không có, ghi -1.</p>
+<p><strong>Subtask:</strong></p>
+<ul>
+<li>Subtask 1 (50% số điểm): <strong>Độ dài xâu S không quá 255 kí tự</strong>, số tạo được trong xâu có không quá 18 chữ số.</li>
+<li>Subtask 2 (30% số điểm): <strong>Độ dài xâu S không quá 10<sup>5</sup> kí tự</strong>, số tạo được trong xâu có không quá 18 chữ số.</li>
+<li>Subtask 3 (20% số điểm): <strong>Độ dài xâu S không quá 10<sup>5</sup> kí tự</strong>, số tạo được trong xâu có thể rất lớn.</li>
+</ul>
+<p><strong>Ví dụ</strong> <em>(Mỗi dòng trong bảng sau là một test độc lập)</em>:</p>
+<table><tr><th>BIA.INP</th><th>BIA.OUT</th><th>Giải thích</th></tr>
+<tr><td><code>sonnam13331hungyen0990</code></td><td><code>13331</code></td><td>Các số có trong xâu là 13331 và 990. Trong đó 13331 là số đối xứng còn 990 không là số đối xứng, nên kết quả là 13331.</td></tr>
+<tr><td><code>van5bia009009asonam</code></td><td><code>9009</code></td><td>Các số có trong xâu là 5 và 9009. Trong đó 5 và 9009 đều là số đối xứng. Số 9009 là số đối xứng lớn nhất nên kết quả là 9009.</td></tr>
+<tr><td><code>lequydonhunghasonnam</code></td><td><code>-1</code></td><td>Không có số đối xứng nào trong xâu nên kết quả là -1</td></tr></table>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+bool isPalindrome(const string &amp;t) {
+    int i = 0, j = (int)t.size() - 1;
+    while (i &lt; j) {
+        if (t[i] != t[j]) return false;
+        ++i; --j;
+    }
+    return true;
+}
+
+// So lon hon: dai hon thi lon hon; bang do dai thi so sanh tu dien
+bool bigger(const string &amp;a, const string &amp;b) {
+    if (a.size() != b.size()) return a.size() &gt; b.size();
+    return a &gt; b;
+}
+
+int main() {
+    freopen("BIA.INP", "r", stdin);
+    freopen("BIA.OUT", "w", stdout);
+
+    string S;
+    if (!getline(cin, S)) return 0;
+    string best = "";
+    for (size_t i = 0; i &lt; S.size(); ) {
+        if (!isdigit((unsigned char)S[i])) { ++i; continue; }
+        size_t j = i;
+        while (j &lt; S.size() &amp;&amp; isdigit((unsigned char)S[j])) ++j;
+        string num = S.substr(i, j - i);
+        // Bo cac chu so 0 khong co nghia o dau
+        size_t p = num.find_first_not_of('0');
+        if (p != string::npos) {
+            num = num.substr(p);
+            if (isPalindrome(num) &amp;&amp; bigger(num, best)) best = num;
+        }
+        i = j;
+    }
+    if (best.empty()) cout &lt;&lt; -1;
+    else cout &lt;&lt; best;
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2025-2026 B4 -->
+<article class="prob" data-cat="b4 sort">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2025–2026 · BÀI 4 · 3,0 ĐIỂM · FILE PHILAO.*</div>
+<h3>Khu rừng phi lao</h3>
+<div class="tags"><span class="tag hot">Sort — 100%</span><span class="tag">Binary search trên đáp án</span><span class="tag">__int128</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> sau d ngày, lượng gỗ của cây i là max(a<sub>i</sub> + d − c, 0). Mọi cây tăng như nhau nên k cây cho nhiều gỗ nhất luôn là k cây có a<sub>i</sub> lớn nhất. Tổng gỗ không giảm theo d → tìm kiếm nhị phân ngày nhỏ nhất; dùng <code class="inl">__int128</code> khi cộng. O(n log n + k log D). Luyện trên LQDOJ: <a href="https://www.lqdoj.edu.vn/problem/26hsg9hye4">26hsg9hye4</a>.</div>
+<p class="src">Nguồn đăng lại: <a href="https://bumbii.tech/hoc-sinh-gioi/thcs/2025-2026/hung-yen/">Bumbii — HSG Hưng Yên 2025–2026</a> (đọc 05/12/2026).</p>
+<details><summary>Xem nguyên văn đề — Khu rừng phi lao</summary><div class="verbatim">
+<p>Cồn Vành (thuộc huyện Tiền Hải, tỉnh Thái Bình cũ nay thuộc xã Hưng Phú, tỉnh Hưng Yên) là khu vực cửa sông ven biển với hệ sinh thái rừng ngập mặn phong phú và những hàng phi lao chắn cát trải dài. Rừng cây phi lao không những là nơi chắn gió, chắn cát mà còn cung cấp gỗ giúp người dân dựng nhà, làm vật dụng.</p>
+<p>Qua nghiên cứu của các kỹ sư lâm nghiệp, các cây phi lao lớn rất đều, mỗi ngày chiều cao của mọi cây đều tăng thêm đúng <strong>1 cm</strong>. Để phục vụ công việc của mình, ban quản lý cần một lượng gỗ với tổng chiều dài ít nhất là <strong>m</strong> (cm) được khai thác từ khu rừng nói trên.</p>
+<p><strong>Quy tắc khai thác như sau:</strong></p>
+<ul>
+<li><em>Chỉ được cắt khi cây có chiều cao lớn hơn <strong>c</strong> (cm) để đảm bảo mỹ quan và phần gốc còn lại vẫn đủ sức chắn gió, chắn cát.</em></li>
+<li><em>Để bảo tồn mật độ rừng, chỉ được phép khai thác tối đa <strong>k</strong> cây.</em></li>
+</ul>
+<p><strong>Yêu cầu:</strong> Trong một khu rừng có n cây phi lao, cây thứ <strong>i</strong> có độ cao <strong>a<sub>i</sub></strong>. Hãy tính xem sau ít nhất bao nhiêu ngày (tính từ ngày 0) thì ban quản lý có thể khai thác để thu được lượng gỗ không nhỏ hơn <strong>m</strong> (cm) theo quy tắc trên?</p>
+<p><strong>Dữ liệu vào từ tệp <code>PHILAO.INP</code>:</strong> Gồm hai dòng:</p>
+<ul>
+<li>Dòng 1: Bốn số nguyên dương <strong>n, m, k, c</strong>. (1 ≤ k ≤ n ≤ 10<sup>5</sup>; 0 ≤ m ≤ 10<sup>18</sup>; 1 ≤ c ≤ 10<sup>18</sup>), giữa các số có một dấu cách.</li>
+<li>Dòng 2: n số nguyên dương <strong>a<sub>1</sub>, a<sub>2</sub>, …, a<sub>n</sub></strong> là chiều cao (<strong>cm</strong>) ban đầu của các cây trong khu rừng (1 ≤ a<sub>i</sub> ≤ 10<sup>12</sup>).</li>
+</ul>
+<p><strong>Kết quả ghi ra tệp <code>PHILAO.OUT</code>:</strong> Một số nguyên là số ngày <strong>ít</strong> nhất cần thiết. Nếu ngày 0 đã có thể khai thác đủ lượng gỗ m thì in ra 0.</p>
+<p><strong>Subtask:</strong></p>
+<ul>
+<li>Subtask 1 (40% số điểm): 1 ≤ m, c ≤ 10<sup>4</sup> và 0 ≤ k ≤ 100.</li>
+<li>Subtask 2 (30% số điểm): 1 ≤ m ≤ 10<sup>8</sup> và 0 ≤ k ≤ 10<sup>4</sup>.</li>
+<li>Subtask 3 (30% số điểm): Không có ràng buộc gì thêm.</li>
+</ul>
+<p><strong>Ví dụ 1:</strong></p>
+<table><tr><th>PHILAO.INP</th><th>PHILAO.OUT</th></tr><tr><td><code>3 5 2 4</code><br><code>10 4 1</code></td><td><code>0</code></td></tr></table>
+<p><strong>Ví dụ 2:</strong></p>
+<table><tr><th>PHILAO.INP</th><th>PHILAO.OUT</th></tr><tr><td><code>6 25 3 10</code><br><code>9 9 20 15 1 8</code></td><td><code>4</code></td></tr></table>
+<p><strong>Giải thích ví dụ 1:</strong> Được chọn tối đa 2 cây cho nhiều gỗ nhất. Ngày 0: Hai cây cao nhất có chiều cao là 10 và 4. Lượng gỗ thu được lần lượt là (10 − 4) + (4 − 4) = 6, tổng bằng 6 &gt; 5 nên đáp án là 0.</p>
+<p><strong>Giải thích ví dụ 2:</strong> Được chọn tối đa 3 cây cao nhất để khai thác là 20, 15 và 9. Ngày 0: Lượng gỗ thu được là (20 − 10) + (15 − 10) + 0 = 15 (15 &lt; 25) nên chưa đủ gỗ. Với số ngày là 4, tổng gỗ là (24 − 10) + (19 − 10) + (13 − 10) = 26 &gt; 25 nên đủ lượng gỗ và đáp án là <strong>4</strong>.</p>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+using int64 = long long;
+
+const int MAXN = 100005;
+int64 a[MAXN];   // mang 1 chieu tinh, khai bao toan cuc
+int n, k;
+int64 m, c;
+
+bool enough(int64 d) {
+    __int128 sum = 0;
+    for (int i = 0; i &lt; k; ++i) {
+        if (a[i] + d &gt; c) {
+            sum += (a[i] + d - c);
+            if (sum &gt;= m) return true;
+        }
+    }
+    return sum &gt;= m;
+}
+
+int main() {
+    freopen("PHILAO.INP", "r", stdin);
+    freopen("PHILAO.OUT", "w", stdout);
+
+    if (!(cin &gt;&gt; n &gt;&gt; m &gt;&gt; k &gt;&gt; c)) return 0;
+    for (int i = 0; i &lt; n; ++i) cin &gt;&gt; a[i];
+
+    sort(a, a + n, greater&lt;int64&gt;());
+    // chi k cay cao nhat (a[0..k-1]) cho nhieu go nhat
+
+    int64 lo = 0, hi = 4000000000000000000LL;
+    while (lo &lt; hi) {
+        int64 mid = lo + (hi - lo) / 2;
+        if (enough(mid)) hi = mid;
+        else lo = mid + 1;
+    }
+    cout &lt;&lt; lo;
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2025-2026 B5 -->
+<article class="prob" data-cat="b5 sang">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2025–2026 · BÀI 5 · 3,0 ĐIỂM · FILE MASO.*</div>
+<h3>Mã số Phố Hiến</h3>
+<div class="tags"><span class="tag hot">Sàng / số học — 100%</span><span class="tag">Segmented sieve</span><span class="tag">Đếm tới 10<sup>12</sup></span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> segmented sieve — sàng nguyên tố tới 10<sup>6</sup>, rồi sàng đoạn [L, R] để đếm số thừa số nguyên tố phân biệt của mỗi số; đúng 3 thừa số phân biệt là “Tam Tài”. <b>Bẫy:</b> không có số Tam Tài thì chỉ in <code class="inl">0</code>; nguồn mâu thuẫn: dữ liệu vào ghi R ≤ 10<sup>12</sup> nhưng Subtask 4 ghi R ≤ 10<sup>14</sup> — giữ nguyên cả hai. Luyện trên LQDOJ: <a href="https://www.lqdoj.edu.vn/problem/26hsg9hye5">26hsg9hye5</a>.</div>
+<p class="src">Nguồn đăng lại: <a href="https://bumbii.tech/hoc-sinh-gioi/thcs/2025-2026/hung-yen/">Bumbii — HSG Hưng Yên 2025–2026</a> (đọc 05/12/2026).</p>
+<details><summary>Xem nguyên văn đề — Mã số Phố Hiến</summary><div class="verbatim">
+<p>Vào thế kỷ XVII, Phố Hiến (Hưng Yên) là thương cảng sầm uất bậc nhất Đàng Ngoài, nơi tàu thuyền từ Nhật Bản, Hà Lan, Anh, Pháp, … tấp nập vào ra buôn bán.</p>
+<p>Để quản lý hàng vạn kiện hàng tơ lụa và gốm sứ xuất khẩu, người ta đánh mã số cho các lô hàng. Các thương nhân ở đây đặc biệt ưa thích những kiện hàng có mã số đặc biệt gọi là "Mã số Tam Tài". Theo quan niệm của các thương nhân lúc bấy giờ, mã số đó là số may mắn vì nó tượng trưng cho "Thiên - Địa - Nhân".</p>
+<p>Một mã số kiện hàng được coi là "Mã số Tam Tài" nếu giá trị của nó là tích của đúng 3 số nguyên tố khác nhau. Ví dụ: 30 = 2 × 3 × 5, do đó 30 là "Mã số Tam Tài". 50 không phải là "Mã số Tam Tài" vì 50 = 2 × 5 × 5 (thừa số 5 xuất hiện 2 lần). 24 = 2 × 2 × 2 × 3 nên 24 cũng không phải.</p>
+<p><strong>Yêu cầu:</strong> Cho hai số nguyên dương L và R. Hãy đếm xem trong đoạn [L, R] có bao nhiêu số là "Mã số Tam Tài" và xác định "Mã số Tam Tài" đầu tiên có trong đoạn [L, R].</p>
+<p><strong>Dữ liệu vào từ tệp <code>MASO.INP</code>:</strong> Một dòng duy nhất chứa hai số nguyên dương L và R (1 ≤ L ≤ R ≤ 10<sup>12</sup> và R − L ≤ 2×10<sup>6</sup>), giữa hai số có một dấu cách.</p>
+<p><strong>Kết quả ghi ra tệp <code>MASO.OUT</code>:</strong> Một dòng duy nhất gồm hai số tương ứng là số lượng "Mã số Tam Tài" trong đoạn [L, R] và "Mã số Tam Tài" đầu tiên có trong đoạn [L, R].</p>
+<p><strong>Subtask:</strong></p>
+<ul>
+<li>Subtask 1 (30% số điểm): 1 ≤ L ≤ R ≤ 10<sup>4</sup>.</li>
+<li>Subtask 2 (25% số điểm): R ≤ 10<sup>12</sup>, nhưng R − L ≤ 1000.</li>
+<li>Subtask 3 (30% số điểm): R ≤ 10<sup>12</sup> và R − L ≤ 10<sup>6</sup>.</li>
+<li>Subtask 4 (15% số điểm): R ≤ 10<sup>14</sup> và R − L ≤ 2×10<sup>6</sup>.</li>
+</ul>
+<p><strong>Ví dụ</strong> <em>(Mỗi dòng trong bảng sau là một test độc lập)</em>:</p>
+<table><tr><th>MASO.INP</th><th>MASO.OUT</th></tr>
+<tr><td><code>20 52</code></td><td><code>2 30</code></td></tr>
+<tr><td><code>1 105</code></td><td><code>7 30</code></td></tr>
+<tr><td><code>1 20</code></td><td><code>0</code></td></tr></table>
+<p><strong>Giải thích ví dụ 1:</strong> Các "Mã số Tam Tài" trong đoạn [20; 52] là 30 = 2×3×5 và 42 = 2×3×7. "Mã số Tam Tài" đầu tiên trong đoạn là 30. Do đó, kết quả là 2 30.</p>
+<p><strong>Giải thích ví dụ 2:</strong> Các "Mã số Tam Tài" trong đoạn [1; 105] là 30 = 2×3×5, 42 = 2×3×7, 66 = 2×3×11, 70 = 2×5×7, 78 = 2×3×13, 102 = 2×3×17, 105 = 3×5×7. "Mã số Tam Tài" đầu tiên trong đoạn là 30. Do đó, kết quả là 7 30.</p>
+<p><strong>Giải thích ví dụ 3:</strong> Không có Mã số Tam Tài trong đoạn [1; 20]. Do đó, kết quả là 0.</p>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+using int64 = long long;
+
+const int MAXL = 10000005;
+const int MAXSEG = 2000005;
+bool isComp[MAXL];          // mang tinh: sang nguyen to
+int primes[700005];         // mang tinh: cac so nguyen to
+int pcnt = 0;
+int64 remArr[MAXSEG];       // mang tinh: phan con lai sau khi chia
+int cntArr[MAXSEG];         // mang tinh: so thua so nguyen to phan biet
+bool badArr[MAXSEG];        // mang tinh: co thua so lap lai
+
+int main() {
+    freopen("MASO.INP", "r", stdin);
+    freopen("MASO.OUT", "w", stdout);
+
+    int64 L, R;
+    if (!(cin &gt;&gt; L &gt;&gt; R)) return 0;
+
+    // Sang lay cac so nguyen to toi sqrt(R)
+    int64 lim = sqrtl((long double)R) + 1;
+    for (int64 i = 2; i * i &lt;= lim; ++i) if (!isComp[i]) {
+        for (int64 j = i * i; j &lt;= lim; j += i) isComp[j] = true;
+    }
+    for (int64 i = 2; i &lt;= lim; ++i) if (!isComp[i]) primes[pcnt++] = (int)i;
+
+    int64 sz = R - L + 1;
+    for (int64 i = 0; i &lt; sz; ++i) {
+        remArr[i] = L + i;
+        cntArr[i] = 0;
+        badArr[i] = false;
+    }
+
+    for (int t = 0; t &lt; pcnt; ++t) {
+        int64 p = primes[t];
+        int64 start = (L + p - 1) / p * p;
+        for (int64 x = start; x &lt;= R; x += p) {
+            int64 id = x - L;
+            if (remArr[id] % p == 0) {
+                cntArr[id]++;
+                int e = 0;
+                while (remArr[id] % p == 0) { remArr[id] /= p; ++e; }
+                if (e &gt; 1) badArr[id] = true;
+            }
+        }
+    }
+
+    int64 dem = 0, first = -1;
+    for (int64 i = 0; i &lt; sz; ++i) {
+        int total = cntArr[i] + (remArr[i] &gt; 1 ? 1 : 0);
+        if (total == 3 &amp;&amp; !badArr[i]) {
+            ++dem;
+            if (first == -1) first = L + i;
+        }
+    }
+    if (dem == 0) cout &lt;&lt; 0;
+    else cout &lt;&lt; dem &lt;&lt; ' ' &lt;&lt; first;
+    return 0;
+}</code></pre></div></div></article>
+<!-- 2024-2025 B1 -->
+<article class="prob" data-cat="b1">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2024–2025 · BÀI 1 · MÃ TAMGIAC TRÊN CODEMATH</div>
+<h3>Tam giác</h3>
+<div class="tags"><span class="tag">Điều kiện if</span><span class="tag">Phân loại theo góc lớn nhất</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> ba góc là góc của một tam giác khi tổng đúng 180. Khi đó xét góc lớn nhất: nhỏ hơn 90 → nhọn, bằng 90 → vuông, lớn hơn 90 → tù. <b>Bẫy:</b> phải kiểm tra tổng bằng 180 trước khi phân loại; in đúng các chuỗi <code class="inl">KHONG</code>, <code class="inl">NHON</code>, <code class="inl">VUONG</code>, <code class="inl">TU</code> không dấu.</div>
+<p class="src">Nguồn đăng lại: <a href="https://laptrinh.codemath.vn/contest/hsghungyen2425/all">CodeMath OJ hsghungyen2425</a> (đọc 05/12/2026; giới hạn 1,0 giây, bộ nhớ 1G; đọc từ bàn phím, ghi ra màn hình).</p>
+<details><summary>Xem nguyên văn đề — Tam giác</summary><div class="verbatim">
+<p>Cho ba số nguyên dương <strong>A, B, C</strong>. Hãy kiểm tra xem <strong>A, B, C</strong> có thể là số đo ba góc của một tam giác không.</p>
+<p>Nếu có thể là số đo ba góc của một tam giác thì đó là <strong>tam giác nhọn</strong>, <strong>tam giác vuông</strong> hay <strong>tam giác tù</strong>?</p>
+<p><strong>Dữ liệu</strong></p>
+<p>Gồm ba số nguyên dương <strong>A, B, C</strong> với:</p>
+<p><code>0 &lt; A, B, C &lt; 180</code></p>
+<p><strong>Kết quả</strong></p>
+<ul>
+<li>Nếu <strong>không</strong> là số đo ba góc của một tam giác thì in ra: <strong><code>KHONG</code></strong></li>
+<li>Nếu là tam giác <strong>nhọn</strong> thì in ra: <strong><code>NHON</code></strong></li>
+<li>Nếu là tam giác <strong>vuông</strong> thì in ra: <strong><code>VUONG</code></strong></li>
+<li>Nếu là tam giác <strong>tù</strong> thì in ra: <strong><code>TU</code></strong></li>
+</ul>
+<p><strong>Ví dụ</strong></p>
+<table><tr><th>Input</th><th>Output</th></tr>
+<tr><td>40 45 80</td><td>KHONG</td></tr>
+<tr><td>40 60 80</td><td>NHON</td></tr>
+<tr><td>90 40 50</td><td>VUONG</td></tr>
+<tr><td>30 100 50</td><td>TU</td></tr></table>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+int main() {
+    freopen("TAMGIAC.INP", "r", stdin);
+    freopen("TAMGIAC.OUT", "w", stdout);
+
+    long long A, B, C;
+    if (!(cin &gt;&gt; A &gt;&gt; B &gt;&gt; C)) return 0;
+    if (A + B + C != 180) {
+        cout &lt;&lt; "KHONG";
+        return 0;
+    }
+    long long mx = max({A, B, C});
+    if (mx &lt; 90) cout &lt;&lt; "NHON";
+    else if (mx == 90) cout &lt;&lt; "VUONG";
+    else cout &lt;&lt; "TU";
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2024-2025 B2 -->
+<article class="prob" data-cat="b2 sort">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2024–2025 · BÀI 2 · TRÊN CODEMATH OJ</div>
+<h3>Tổng k</h3>
+<div class="tags"><span class="tag">Sort</span><span class="tag">Prefix sum</span><span class="tag">Có số âm</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> để chọn được nhiều số nhất với tổng không quá k, luôn chọn các số nhỏ nhất: sắp xếp tăng dần, cộng dồn tiền tố và lấy số lượng lớn nhất t sao cho tổng t số đầu ≤ k. Nếu ngay cả chọn 0 số cũng không thỏa (k &lt; 0) thì in −1. <b>Bẫy:</b> dãy có số âm nên không cộng dồn theo thứ tự nhập; |k| tới 10<sup>15</sup> → tổng phải là <code class="inl">long long</code>.</div>
+<p class="src">Nguồn đăng lại: <a href="https://laptrinh.codemath.vn/contest/hsghungyen2425/all">CodeMath OJ hsghungyen2425</a> (đọc 05/12/2026; giới hạn 1,0 giây, bộ nhớ 1G; đọc từ bàn phím, ghi ra màn hình).</p>
+<details><summary>Xem nguyên văn đề — Tổng k</summary><div class="verbatim">
+<p>Cho hai số nguyên <strong>n, k</strong> và dãy số nguyên <strong>A<sub>1</sub>, A<sub>2</sub>, A<sub>3</sub>, …, A<sub>n</sub></strong>.</p>
+<p><strong>Yêu cầu</strong></p>
+<p>Hãy lập trình chọn ra <strong>nhiều nhất</strong> các số trong dãy <strong>A</strong> để <strong>tổng các số đó không lớn hơn k</strong>.</p>
+<p><strong>Dữ liệu</strong></p>
+<ul>
+<li>Dòng đầu tiên chứa hai số nguyên <strong>n, k</strong> (<code>n ≤ 100</code>, |k| ≤ 10<sup>15</sup>).</li>
+<li>Dòng thứ hai chứa <strong>n</strong> số nguyên <strong>A<sub>1</sub>, A<sub>2</sub>, …, A<sub>n</sub></strong>. Các số trong dãy <strong>A</strong> đều có giá trị tuyệt đối không vượt quá 10<sup>9</sup>.</li>
+</ul>
+<p><strong>Kết quả</strong></p>
+<ul>
+<li>Ghi ra <strong>một số nguyên duy nhất</strong> là <strong>số lượng lớn nhất</strong> chọn được.</li>
+<li>Trường hợp <strong>không có cách chọn nào thỏa mãn</strong>, đưa ra số <strong>-1</strong>.</li>
+<li>Chú ý: <strong>không chọn bất cứ số nào</strong> cũng coi là một cách chọn (<strong>chọn 0 số</strong>).</li>
+</ul>
+<p><strong>Ví dụ 1</strong></p>
+<table><tr><th>Input</th><th>Output</th></tr><tr><td>4 10<br>2 2 5 6</td><td>3</td></tr></table>
+<p><strong>Giải thích:</strong> Trong ví dụ 1, các số được chọn là ba số đầu (2, 2, 5).</p>
+<p><strong>Ví dụ 2</strong></p>
+<table><tr><th>Input</th><th>Output</th></tr><tr><td>4 1<br>2 6 5 2</td><td>0</td></tr></table>
+<p><strong>Giải thích:</strong> Trong ví dụ 2, ta không chọn bất cứ số nào.</p>
+<p><strong>Ràng buộc</strong></p>
+<ul>
+<li>Có 40% test tương ứng 40% số điểm có <code>n = 1</code>;</li>
+<li>Có 60% test tương ứng 60% số điểm có <code>n ≤ 100</code>, |k| ≤ 10<sup>15</sup>.</li>
+</ul>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+using int64 = long long;
+
+const int MAXN = 105;
+int64 a[MAXN];   // mang 1 chieu tinh (n &lt;= 100)
+
+int main() {
+    freopen("TONGK.INP", "r", stdin);
+    freopen("TONGK.OUT", "w", stdout);
+
+    int n;
+    int64 k;
+    if (!(cin &gt;&gt; n &gt;&gt; k)) return 0;
+    for (int i = 0; i &lt; n; ++i) cin &gt;&gt; a[i];
+
+    if (k &lt; 0) {           // ngay ca chon 0 so (tong 0) cung vuot k
+        cout &lt;&lt; -1;
+        return 0;
+    }
+    sort(a, a + n);   // chon cac so nho nhat de duoc nhieu so nhat
+    int64 pref = 0;
+    int ans = 0;
+    for (int i = 0; i &lt; n; ++i) {
+        pref += a[i];
+        if (pref &lt;= k) ans = i + 1;
+    }
+    cout &lt;&lt; ans;
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2024-2025 B3 -->
+<article class="prob" data-cat="b3 chuoi">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2024–2025 · BÀI 3 · MÃ DEMSO TRÊN CODEMATH</div>
+<h3>Đếm số trong xâu</h3>
+<div class="tags"><span class="tag hot">Chuỗi — 100%</span><span class="tag">Đếm tần suất</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> tách các đoạn chữ số liên tiếp thành số nguyên (giá trị ≤ 10000 nên dùng mảng đếm tần suất kích thước 10001). <b>Bẫy:</b> “0012” và “12” là cùng một số 12; số 0 không phải số nguyên dương nên không đếm. O(|S|).</div>
+<p class="src">Nguồn đăng lại: <a href="https://bumbii.tech/hoc-sinh-gioi/thcs/2024-2025/hung-yen/">Bumbii — HSG Hưng Yên 2024–2025</a> và <a href="https://laptrinh.codemath.vn/contest/hsghungyen2425/all">CodeMath OJ hsghungyen2425</a> (hai nguồn khớp nhau từng câu chữ; đọc 05/12/2026). Thời gian chạy 1 giây/test; đọc từ bàn phím, ghi ra màn hình.</p>
+<details><summary>Xem nguyên văn đề — Đếm số trong xâu</summary><div class="verbatim">
+<p>Cho xâu ký tự <strong>S</strong> gồm các ký tự số hoặc chữ cái latin. Các đoạn ký tự số liên tiếp tạo thành các số nguyên có giá trị <strong>không vượt quá 10000</strong>.</p>
+<p>Ví dụ: xâu aB12C2de184a0012a45 ta có các số nguyên 12, 2, 184, 12, 45.</p>
+<p><strong>Yêu cầu:</strong></p>
+<p>Đếm số lượng <strong>số nguyên dương</strong> xuất hiện <strong>duy nhất một lần</strong> trong xâu <strong>S</strong>.</p>
+<p><strong>Dữ liệu vào:</strong></p>
+<p>Một dòng duy nhất chứa xâu <strong>S</strong> có độ dài <strong>không vượt quá 10000</strong>.</p>
+<p><strong>Kết quả:</strong></p>
+<p>Đưa ra <strong>số lượng số nguyên dương</strong> xuất hiện <strong>duy nhất</strong> tìm được.</p>
+<p><strong>Ví dụ 1:</strong></p>
+<table><tr><th>Input</th><th>Output</th></tr><tr><td>aB12C2de184a0012a45</td><td>3</td></tr></table>
+<p><strong>Ví dụ 2:</strong></p>
+<table><tr><th>Input</th><th>Output</th></tr><tr><td>aB12C12de184a0012a45</td><td>2</td></tr></table>
+<p><strong>Giải thích:</strong></p>
+<ul>
+<li>Trong ví dụ 1, có 3 số nguyên dương xuất hiện duy nhất một lần là: 2, 45, 184.</li>
+<li>Trong ví dụ 2, có 2 số nguyên dương xuất hiện duy nhất một lần là: 45, 184.</li>
+</ul>
+<p><strong>Ràng buộc:</strong></p>
+<ul>
+<li>20% số test tương ứng 20% số điểm: tất cả các số xuất hiện đều là số có <strong>một chữ số</strong> và xuất hiện <strong>duy nhất một lần</strong>.</li>
+<li>30% số test khác tương ứng 30% số điểm: tất cả các số xuất hiện đều là số có <strong>một chữ số</strong>.</li>
+<li>50% số test còn lại tương ứng 50% số điểm: không có ràng buộc bổ sung.</li>
+</ul>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+const int MAXV = 10000;
+int freqArr[MAXV + 1];   // mang 1 chieu tinh dem tan suat
+
+int main() {
+    freopen("DEMSO.INP", "r", stdin);
+    freopen("DEMSO.OUT", "w", stdout);
+
+    string s;
+    if (!getline(cin, s)) return 0;
+    for (size_t i = 0; i &lt; s.size(); ) {
+        if (!isdigit((unsigned char)s[i])) { ++i; continue; }
+        int val = 0;
+        while (i &lt; s.size() &amp;&amp; isdigit((unsigned char)s[i])) {
+            val = val * 10 + (s[i] - '0');
+            ++i;
+        }
+        if (val &gt; 0) freqArr[val]++;   // 0 khong phai so nguyen duong
+    }
+    int ans = 0;
+    for (int v = 1; v &lt;= MAXV; ++v)
+        if (freqArr[v] == 1) ++ans;
+    cout &lt;&lt; ans;
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2024-2025 B4 -->
+<article class="prob" data-cat="b4 sort">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2024–2025 · BÀI 4 · MÃ CNN TRÊN CODEMATH</div>
+<h3>Chênh lệch nhỏ nhất</h3>
+<div class="tags"><span class="tag hot">Sort — 100%</span><span class="tag">Two pointers / lower_bound</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> sắp xếp cả hai mảng rồi dùng two pointers (hoặc với mỗi phần tử của mảng này, binary search trong mảng kia) để tìm cặp có hiệu tuyệt đối nhỏ nhất. O((m+n) log(m+n)). <b>Bẫy:</b> so sánh từng cặp là O(m×n) sẽ quá thời gian.</div>
+<p class="src">Nguồn đăng lại: <a href="https://bumbii.tech/hoc-sinh-gioi/thcs/2024-2025/hung-yen/">Bumbii — HSG Hưng Yên 2024–2025</a> (đọc 05/12/2026).</p>
+<details><summary>Xem nguyên văn đề — Chênh lệch nhỏ nhất</summary><div class="verbatim">
+<p>Thầy Sơn dạy và tổ chức thi tin học cho hai lớp học: lớp <strong>9A</strong> có <strong>m</strong> học sinh có điểm thi là A<sub>1</sub>, A<sub>2</sub>, A<sub>3</sub>, …, A<sub>m</sub> và lớp <strong>9B</strong> có <strong>n</strong> học sinh có điểm thi là B<sub>1</sub>, B<sub>2</sub>, B<sub>3</sub>, …, B<sub>n</sub>.</p>
+<p>Thầy Sơn muốn chọn ra <strong>hai bạn khác lớp</strong> sao cho <strong>chênh lệch điểm giữa hai bạn là nhỏ nhất</strong>.</p>
+<p><strong>Yêu cầu:</strong></p>
+<p>Hãy lập trình xác định <strong>chênh lệch điểm nhỏ nhất</strong> của hai bạn mà thầy Sơn chọn.</p>
+<p><strong>Dữ liệu vào:</strong></p>
+<ul>
+<li>Dòng đầu ghi hai số nguyên dương <strong>m, n</strong> (m, n ≤ 2 × 10<sup>5</sup>).</li>
+<li>Dòng thứ hai là <strong>m</strong> số nguyên dương A<sub>1</sub>, A<sub>2</sub>, …, A<sub>m</sub>.</li>
+<li>Dòng thứ ba là <strong>n</strong> số nguyên dương B<sub>1</sub>, B<sub>2</sub>, …, B<sub>n</sub>.</li>
+</ul>
+<p><strong>Kết quả:</strong></p>
+<p>Đưa ra <strong>một số nguyên không âm</strong> là <strong>chênh lệch điểm nhỏ nhất</strong> giữa hai bạn khác lớp mà thầy Sơn chọn.</p>
+<p><strong>Ví dụ 1:</strong></p>
+<table><tr><th>Input</th><th>Output</th></tr><tr><td>3 2<br>7 5 8<br>6 7</td><td>0</td></tr></table>
+<p><strong>Ví dụ 2:</strong></p>
+<table><tr><th>Input</th><th>Output</th></tr><tr><td>3 2<br>7 5 8<br>6 10</td><td>1</td></tr></table>
+<p><strong>Giải thích:</strong></p>
+<ul>
+<li>Trong ví dụ 1, thầy Sơn chọn (A<sub>1</sub>, B<sub>2</sub>).</li>
+<li>Trong ví dụ 2, thầy Sơn chọn (A<sub>1</sub>, B<sub>1</sub>) hoặc (A<sub>2</sub>, B<sub>1</sub>).</li>
+</ul>
+<p><strong>Ràng buộc:</strong></p>
+<p>Gọi x<sub>max</sub> là điểm lớn nhất của các bạn học sinh có thể đạt được.</p>
+<ul>
+<li>Có 20% test tương ứng 20% số điểm có m, n ≤ 1000, x<sub>max</sub> ≤ 1000.</li>
+<li>Có 30% test khác tương ứng 30% số điểm có x<sub>max</sub> ≤ 1000.</li>
+<li>50% test còn lại tương ứng 50% số điểm có x<sub>max</sub> ≤ 10<sup>9</sup>.</li>
+</ul>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+using int64 = long long;
+
+const int MAXN = 200005;
+int64 A[MAXN];   // mang 1 chieu tinh
+int64 B[MAXN];   // mang 1 chieu tinh
+
+int main() {
+    freopen("CNN.INP", "r", stdin);
+    freopen("CNN.OUT", "w", stdout);
+
+    int m, n;
+    if (!(cin &gt;&gt; m &gt;&gt; n)) return 0;
+    for (int i = 0; i &lt; m; ++i) cin &gt;&gt; A[i];
+    for (int i = 0; i &lt; n; ++i) cin &gt;&gt; B[i];
+    sort(A, A + m);
+    sort(B, B + n);
+
+    int64 ans = LLONG_MAX;
+    int i = 0, j = 0;
+    while (i &lt; m &amp;&amp; j &lt; n) {
+        ans = min(ans, llabs(A[i] - B[j]));
+        if (A[i] &lt; B[j]) ++i;
+        else ++j;
+    }
+    cout &lt;&lt; ans;
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2024-2025 B5 -->
+<article class="prob" data-cat="b5 sang">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2024–2025 · BÀI 5 · MÃ SIEUNT TRÊN CODEMATH</div>
+<h3>Số siêu nguyên tố</h3>
+<div class="tags"><span class="tag hot">Sàng / số học — 100%</span><span class="tag">Sinh DFS</span><span class="tag">Đếm tới 10<sup>12</sup></span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> định nghĩa thực chất là số nguyên tố “cắt phải”: mọi tiền tố đều nguyên tố. Số như vậy tới 10<sup>12</sup> rất ít (chỉ vài nghìn) → sinh bằng DFS từ 2, 3, 5, 7, mỗi bước thêm chữ số lẻ 1, 3, 7, 9 rồi kiểm tra nguyên tố. Tuyệt đối không duyệt từng số từ a tới b. <b>Bẫy:</b> b tới 10<sup>12</sup> nên mọi biến phải là <code class="inl">long long</code>.</div>
+<p class="src">Nguồn đăng lại: <a href="https://bumbii.tech/hoc-sinh-gioi/thcs/2024-2025/hung-yen/">Bumbii — HSG Hưng Yên 2024–2025</a> (đọc 05/12/2026). Ghi chú: câu về số 17 và dòng ràng buộc “40% test … 50% số điểm” giữ nguyên như nguồn.</p>
+<details><summary>Xem nguyên văn đề — Số siêu nguyên tố</summary><div class="verbatim">
+<p>Một số tự nhiên <strong>lớn hơn 10</strong> được gọi là <strong>số siêu nguyên tố</strong> nếu <strong>xóa bỏ chữ số hàng đơn vị của số đó</strong> ta được <strong>một số nguyên tố</strong>.</p>
+<p>Ví dụ số <strong>293</strong> là số siêu nguyên tố vì <strong>293, 29, 2</strong> là các số nguyên tố.</p>
+<p>Số <strong>17</strong> không phải số siêu nguyên tố vì xóa <strong>1</strong> không phải số nguyên tố.</p>
+<p><strong>Yêu cầu:</strong></p>
+<p>Cho hai số nguyên dương <strong>a</strong> và <strong>b</strong> (<strong>a &lt; b ≤ 10<sup>12</sup></strong>).</p>
+<p>Đếm <strong>số lượng số siêu nguyên tố</strong> trong phạm vi từ <strong>a</strong> đến <strong>b</strong>.</p>
+<p><strong>Dữ liệu vào:</strong></p>
+<p>Hai số nguyên dương <strong>a</strong> và <strong>b</strong> (a &lt; b ≤ 10<sup>12</sup>).</p>
+<p><strong>Kết quả:</strong></p>
+<p>Ghi ra <strong>số lượng số siêu nguyên tố</strong> tìm được.</p>
+<p><strong>Ví dụ 1:</strong></p>
+<table><tr><th>Input</th><th>Output</th></tr><tr><td>23 36</td><td>3</td></tr></table>
+<p><strong>Ví dụ 2:</strong></p>
+<table><tr><th>Input</th><th>Output</th></tr><tr><td>100 311</td><td>4</td></tr></table>
+<p><strong>Giải thích:</strong></p>
+<ul>
+<li>Trong ví dụ 1, các số siêu nguyên tố là: <strong>23, 29, 31</strong>.</li>
+<li>Trong ví dụ 2, các số siêu nguyên tố là: <strong>233, 239, 293, 311</strong>.</li>
+</ul>
+<p><strong>Ràng buộc:</strong></p>
+<ul>
+<li>Có 15% test tương ứng 15% số điểm có a ≤ b ≤ 100.</li>
+<li>Có 15% test tương ứng 15% số điểm có a ≤ b ≤ 10000.</li>
+<li>Có 30% test khác tương ứng 30% số điểm có a ≤ b ≤ 10<sup>6</sup>.</li>
+<li>40% test còn lại tương ứng 50% số điểm không có ràng buộc gì thêm.</li>
+</ul>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+using int64 = long long;
+
+const int SMAX = 1000000;
+bool isComp[SMAX + 1];     // mang tinh: sang nguyen to
+int primes[80000];         // mang tinh
+int pcnt = 0;
+int64 superArr[100000];    // mang tinh: cac so sieu nguyen to sinh ra
+int scnt = 0;
+int64 LIM;
+
+bool isPrime(int64 n) {
+    if (n &lt; 2) return false;
+    for (int t = 0; t &lt; pcnt; ++t) {
+        int64 p = primes[t];
+        if (p * p &gt; n) break;
+        if (n % p == 0) return n == p;
+    }
+    return true;
+}
+
+void dfs(int64 x) {
+    int cand[4] = {1, 3, 7, 9};
+    for (int t = 0; t &lt; 4; ++t) {
+        int64 y = x * 10 + cand[t];
+        if (y &gt; LIM) return;
+        if (isPrime(y)) {
+            superArr[scnt++] = y;
+            dfs(y);
+        }
+    }
+}
+
+int main() {
+    freopen("SIEUNT.INP", "r", stdin);
+    freopen("SIEUNT.OUT", "w", stdout);
+
+    int64 a, b;
+    if (!(cin &gt;&gt; a &gt;&gt; b)) return 0;
+    LIM = b;
+
+    // Sang lay nguyen to toi 10^6 = sqrt(10^12) de kiem tra nguyen to
+    for (int i = 2; i * i &lt;= SMAX; ++i) if (!isComp[i]) {
+        for (int j = i * i; j &lt;= SMAX; j += i) isComp[j] = true;
+    }
+    for (int i = 2; i &lt;= SMAX; ++i) if (!isComp[i]) primes[pcnt++] = i;
+
+    int64 starts[4] = {2, 3, 5, 7};
+    for (int t = 0; t &lt; 4; ++t) dfs(starts[t]);
+
+    int64 ans = 0;
+    for (int i = 0; i &lt; scnt; ++i)
+        if (superArr[i] &gt;= a &amp;&amp; superArr[i] &lt;= b) ++ans;
+    cout &lt;&lt; ans;
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2023-2024 B1 -->
+<article class="prob" data-cat="b1">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2023–2024 · BÀI 1 · FILE EVEN.*</div>
+<h3>Số chẵn</h3>
+<div class="tags"><span class="tag">Công thức O(1)</span><span class="tag">Đếm trên đoạn</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> số lượng số chẵn trong [1, X] là X/2 (chia nguyên), nên đáp án = R/2 − (L−1)/2. <b>Bẫy:</b> duyệt từng số từ L tới R là thừa và chậm với L, R tới 10<sup>9</sup>; nhớ trừ phần trước L bằng (L−1)/2 chứ không phải L/2.</div>
+<p class="src">Nguồn toàn văn: <a href="https://laptrinh.codemath.vn/contest/hsghungyen2324/all">CodeMath OJ hsghungyen2324</a> (đọc 05/12/2026; giới hạn 1,0 giây, bộ nhớ 1G). Đề gồm 3 trang, 5 bài × 4 điểm, 150 phút.</p>
+<details><summary>Xem nguyên văn đề — Số chẵn</summary><div class="verbatim">
+<p>Cho <code>2</code> số nguyên dương <strong>L</strong> và <strong>R</strong> (L &lt; R). Hãy xác định số lượng các số chẵn trong đoạn [L; R].</p>
+<p><strong>Dữ liệu</strong></p>
+<p>Đọc vào hai số nguyên <strong>L, R</strong> (L, R ≤ 10<sup>9</sup>), các số cách nhau bởi dấu cách.</p>
+<p><strong>Kết quả</strong></p>
+<p>Ghi ra một số nguyên duy nhất là kết quả của bài toán.</p>
+<p><strong>Ví dụ</strong></p>
+<p><strong>Ví dụ 1</strong></p>
+<p><strong>INPUT</strong></p>
+<pre><code>1 15</code></pre>
+<p><strong>OUTPUT</strong></p>
+<pre><code>7</code></pre>
+<p><strong>Ví dụ 2</strong></p>
+<p><strong>INPUT</strong></p>
+<pre><code>5 16</code></pre>
+<p><strong>OUTPUT</strong></p>
+<pre><code>6</code></pre>
+<p><strong>Ràng buộc</strong></p>
+<ul>
+<li>Có <code>80%</code> test tương ứng <code>80%</code> số điểm có L, R ≤ 10<sup>6</sup>.</li>
+<li>Có <code>20%</code> test tương ứng <code>20%</code> số điểm ứng với trường hợp còn lại L, R ≤ 10<sup>9</sup>.</li>
+</ul>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+int main() {
+    freopen("EVEN.INP", "r", stdin);
+    freopen("EVEN.OUT", "w", stdout);
+
+    long long L, R;
+    if (!(cin &gt;&gt; L &gt;&gt; R)) return 0;
+    // So luong so chan trong [1, X] la X/2 (chia nguyen)
+    cout &lt;&lt; R / 2 - (L - 1) / 2;
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2023-2024 B2 -->
+<article class="prob" data-cat="b2">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2023–2024 · BÀI 2 · FILE MIN.*</div>
+<h3>Số nhỏ nhất</h3>
+<div class="tags"><span class="tag">Duyệt mảng 1 vòng</span><span class="tag">Min có điều kiện</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> duyệt mảng một vòng, giữ lại số lẻ nhỏ nhất trong các số lớn hơn K; không gặp số nào thỏa thì in −1. O(N). <b>Bẫy:</b> điều kiện là “lớn hơn K” chứ không phải “≥ K” — ở ví dụ 1, số 25 là số lẻ nhưng không lớn hơn K = 25 nên đáp án là 27; quên trường hợp không có số thỏa mãn (−1) cũng mất điểm.</div>
+<p class="src">Nguồn toàn văn: <a href="https://laptrinh.codemath.vn/contest/hsghungyen2324/all">CodeMath OJ hsghungyen2324</a> (đọc 05/12/2026; giới hạn 1,0 giây, bộ nhớ 1G). Đề gồm 3 trang, 5 bài × 4 điểm, 150 phút.</p>
+<details><summary>Xem nguyên văn đề — Số nhỏ nhất</summary><div class="verbatim">
+<p>Cho dãy số gồm <strong>N</strong> số nguyên dương <strong>A<sub>1</sub>, A<sub>2</sub>, ..., A<sub>N</sub></strong> (|A<sub>i</sub>| ≤ 10<sup>9</sup>) và số nguyên <strong>K</strong>. Hãy tìm số lẻ nhỏ nhất trong dãy số có giá trị lớn hơn <strong>K</strong>.</p>
+<p><strong>Dữ liệu</strong></p>
+<p>gồm:</p>
+<ul>
+<li>Dòng đầu tiên chứa <code>2</code> số nguyên dương <strong>N</strong> và <strong>K</strong> (N ≤ 10<sup>6</sup>, K ≤ 10<sup>9</sup>).</li>
+<li>Dòng thứ hai ghi <strong>N</strong> số nguyên dương <strong>A<sub>1</sub>, A<sub>2</sub>, ..., A<sub>N</sub></strong>, các phần tử được ngăn cách bởi một dấu cách.</li>
+</ul>
+<p><strong>Kết quả</strong></p>
+<p>Ghi ra kết quả tìm được, trường hợp không có số thỏa mãn ghi <code>-1</code>.</p>
+<p><strong>Ví dụ</strong></p>
+<p><strong>Ví dụ 1</strong></p>
+<p><strong>INPUT</strong></p>
+<pre><code>8 25
+3 5 10 30 25 27 29 26</code></pre>
+<p><strong>OUTPUT</strong></p>
+<pre><code>27</code></pre>
+<p><strong>Ví dụ 2</strong></p>
+<p><strong>INPUT</strong></p>
+<pre><code>5 15
+1 2 3 4 5</code></pre>
+<p><strong>OUTPUT</strong></p>
+<pre><code>-1</code></pre>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+const int MAXN = 1000005;
+long long a[MAXN];   // mang 1 chieu tinh
+
+int main() {
+    freopen("MIN.INP", "r", stdin);
+    freopen("MIN.OUT", "w", stdout);
+
+    int N;
+    long long K;
+    if (!(cin &gt;&gt; N &gt;&gt; K)) return 0;
+    for (int i = 0; i &lt; N; ++i) cin &gt;&gt; a[i];
+
+    long long ans = LLONG_MAX;
+    for (int i = 0; i &lt; N; ++i) {
+        if (a[i] % 2 != 0 &amp;&amp; a[i] &gt; K) ans = min(ans, a[i]);
+    }
+    if (ans == LLONG_MAX) cout &lt;&lt; -1;
+    else cout &lt;&lt; ans;
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2023-2024 B3 -->
+<article class="prob" data-cat="b3 chuoi">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2023–2024 · BÀI 3 · FILE COUNTRY.*</div>
+<h3>Đếm từ</h3>
+<div class="tags"><span class="tag hot">Chuỗi — 100%</span><span class="tag">Đếm nhóm ký tự</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> đếm số lần chuyển từ dấu cách sang ký tự không phải dấu cách. <b>Bẫy:</b> nhiều dấu cách liên tiếp, dấu cách ở đầu/cuối; đọc cả dòng bằng <code class="inl">getline</code> — dùng <code class="inl">cin &gt;&gt; s</code> sẽ mất phần sau dấu cách đầu tiên.</div>
+<p class="src">Nguồn toàn văn: <a href="https://laptrinh.codemath.vn/contest/hsghungyen2324/all">CodeMath OJ hsghungyen2324</a> (đọc 05/12/2026; giới hạn 1,0 giây, bộ nhớ 1G). Đề gồm 3 trang, 5 bài × 4 điểm, 150 phút.</p>
+<details><summary>Xem nguyên văn đề — Đếm từ</summary><div class="verbatim">
+<p>Cho xâu <strong>S</strong> có độ dài không quá <code>255</code> kí tự gồm các chữ cái và dấu cách. Hãy cho biết trong xâu <strong>S</strong> có bao nhiêu từ. Biết rằng từ là một tập các kí tự liên tiếp nhau và được ngăn cách nhau bởi một dấu cách.</p>
+<p><strong>Dữ liệu</strong></p>
+<p>Đọc một xâu kí tự <strong>S</strong>.</p>
+<p><strong>Kết quả</strong></p>
+<p>Ghi ra số lượng các từ trong xâu <strong>S</strong>.</p>
+<p><strong>Ví dụ</strong></p>
+<p><strong>Ví dụ 1</strong></p>
+<p><strong>INPUT</strong></p>
+<pre><code>Hoc tin hoc</code></pre>
+<p><strong>OUTPUT</strong></p>
+<pre><code>3</code></pre>
+<p><strong>Ví dụ 2</strong></p>
+<p><strong>INPUT</strong></p>
+<pre><code>Cuoc thi hoc sinh cap THCS</code></pre>
+<p><strong>OUTPUT</strong></p>
+<pre><code>6</code></pre>
+<p><strong>Ràng buộc</strong></p>
+<ul>
+<li>Có <code>50%</code> test tương ứng <code>50%</code> số điểm các từ trong <strong>S</strong> phân cách nhau bởi một dấu cách.</li>
+<li>Có <code>50%</code> test tương ứng <code>50%</code> số điểm ứng với trường hợp còn lại.</li>
+</ul>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+int main() {
+    freopen("COUNTRY.INP", "r", stdin);
+    freopen("COUNTRY.OUT", "w", stdout);
+
+    string s;
+    getline(cin, s);
+    int ans = 0;
+    bool inWord = false;
+    for (char ch : s) {
+        if (ch != ' ') {
+            if (!inWord) { ++ans; inWord = true; }
+        } else {
+            inWord = false;
+        }
+    }
+    cout &lt;&lt; ans;
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2023-2024 B4 -->
+<article class="prob" data-cat="b4 sang">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2023–2024 · BÀI 4 · FILE SUMDIVHY.*</div>
+<h3>Tổng các ước số</h3>
+<div class="tags"><span class="tag hot">Sàng / số học — 100%</span><span class="tag">Tiền tính + O(1)/truy vấn</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> sàng tính tổng ước cho mọi số tới 10<sup>6</sup> một lần: với mỗi i, cộng i vào tổng ước của mọi bội số của i (~14×10<sup>6</sup> phép cộng); mỗi truy vấn trả lời O(1). <b>Bẫy:</b> Q tới 10<sup>6</sup> nên phải nhập/xuất nhanh; không phân tích thừa số từng số.</div>
+<p class="src">Nguồn toàn văn: <a href="https://laptrinh.codemath.vn/contest/hsghungyen2324/all">CodeMath OJ hsghungyen2324</a> (đọc 05/12/2026).</p>
+<details><summary>Xem nguyên văn đề — Tổng các ước số</summary><div class="verbatim">
+<p>Buổi học môn Toán hôm nay, Minh được cô giáo dạy về cách tìm ước của một số nguyên dương. Minh rất thích thú về cách tìm ước mà cô giáo đã dạy. Minh đã nghĩ ra một bài toán để đố Nam như sau: Cho <strong>Q</strong> số nguyên dương <strong>N</strong>, với mỗi số nguyên <strong>N</strong> hãy cho biết tổng các ước của nó (bao gồm cả <code>1</code> và chính nó). Em hãy giúp Nam giải bài toán trên.</p>
+<p>Ví dụ: Số <code>6</code> có các ước là <code>1, 2, 3, 6</code>. Do đó ta có tổng ước là: <code>1 + 2 + 3 + 6 = 12</code>.</p>
+<p><strong>Dữ liệu</strong></p>
+<p>Đọc vào gồm:</p>
+<ul>
+<li>Dòng đầu tiên ghi số <strong>Q</strong> (1 ≤ Q ≤ 10<sup>6</sup>).</li>
+<li><strong>Q</strong> dòng tiếp theo mỗi dòng ghi một số nguyên dương <strong>N</strong> (1 ≤ N ≤ 10<sup>6</sup>).</li>
+</ul>
+<p><strong>Kết quả</strong></p>
+<p>Ghi ra gồm <strong>Q</strong> dòng, trên mỗi dòng ghi tổng ước của mỗi số <strong>N</strong> đã tìm được.</p>
+<p><strong>Ví dụ</strong></p>
+<p><strong>INPUT</strong></p>
+<pre><code>6
+1
+6
+3
+12
+5
+30</code></pre>
+<p><strong>OUTPUT</strong></p>
+<pre><code>1
+12
+4
+28
+6
+72</code></pre>
+<p><strong>Ràng buộc</strong></p>
+<ul>
+<li>Có <code>30%</code> test tương ứng <code>30%</code> số điểm có Q, N ≤ 10<sup>3</sup>.</li>
+<li>Có <code>30%</code> test tương ứng <code>30%</code> số điểm có Q = 10<sup>3</sup> và N ≤ 10<sup>6</sup>.</li>
+<li>Có <code>40%</code> test tương ứng <code>40%</code> số điểm ứng với trường hợp còn lại.</li>
+</ul>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+const int MAXQ = 1000005;
+const int MAXN = 1000005;
+int qs[MAXQ];              // mang 1 chieu tinh: cac truy van
+long long sumDiv[MAXN];    // mang 1 chieu tinh: tong uoc
+
+int main() {
+    freopen("SUMDIVHY.INP", "r", stdin);
+    freopen("SUMDIVHY.OUT", "w", stdout);
+
+    int Q;
+    if (!(cin &gt;&gt; Q)) return 0;
+    int mx = 0;
+    for (int i = 0; i &lt; Q; ++i) {
+        cin &gt;&gt; qs[i];
+        mx = max(mx, qs[i]);
+    }
+    // Sang: cong i vao tong uoc cua moi boi so cua i
+    for (int i = 1; i &lt;= mx; ++i)
+        for (int j = i; j &lt;= mx; j += i)
+            sumDiv[j] += i;
+    for (int i = 0; i &lt; Q; ++i) cout &lt;&lt; sumDiv[qs[i]] &lt;&lt; '\n';
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2023-2024 B5 -->
+<article class="prob" data-cat="b5 chuoi sort">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2023–2024 · BÀI 5 · FILE PAIR.*</div>
+<h3>Cặp số chẵn lẻ</h3>
+<div class="tags"><span class="tag hot">Chuỗi — 100%</span><span class="tag hot">Sort — 100%</span><span class="tag">Greedy</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> mỗi đoạn liên tiếp tối đa mà các chữ số kề nhau đều khác chẵn–lẻ là một thành phần liên thông; trong mỗi thành phần, các phép đổi chỗ kề sinh ra mọi hoán vị → sắp xếp tăng dần các chữ số trong từng thành phần. <b>Bẫy:</b> chữ số 0 không được đứng đầu số; đọc N dưới dạng xâu.</div>
+<p class="src">Nguồn toàn văn: <a href="https://laptrinh.codemath.vn/contest/hsghungyen2324/all">CodeMath OJ hsghungyen2324</a> (đọc 05/12/2026).</p>
+<details><summary>Xem nguyên văn đề — Cặp số chẵn lẻ</summary><div class="verbatim">
+<p>Cho số nguyên dương <strong>N</strong>. Có thể coi <strong>N = a<sub>1</sub>a<sub>2</sub> ... a<sub>m</sub></strong> (0 ≤ a<sub>i</sub> ≤ 9, i = 1..m) tức là số nguyên dương <strong>N</strong> có <strong>m</strong> chữ số. Người ta có thể thực hiện thay đổi các cặp số <strong>(a<sub>i</sub>, a<sub>i+1</sub>)</strong> nếu hai số <strong>a<sub>i</sub></strong> và <strong>a<sub>i+1</sub></strong> là cặp số chẵn lẻ hoặc cặp số lẻ chẵn.</p>
+<p>Ví dụ: <strong>N = 152984</strong> ta có thể thực hiện thay đổi như sau:</p>
+<ul>
+<li>Thực hiện đổi vị trí thứ <code>2</code> (a<sub>2</sub> = 5) và vị trí <code>3</code> (a<sub>3</sub> = 2) cho nhau ta được số <code>125984</code>.</li>
+<li>Thực hiện thay đổi vị trí <code>4</code> (a<sub>4</sub> = 9) và vị trí <code>5</code> (a<sub>5</sub> = 8) cho nhau ta được <code>125894</code>.</li>
+</ul>
+<p>Tuy nhiên, với <strong>N = 152984</strong> ta không thể thay đổi vị trí <code>1</code> (a<sub>1</sub> = 1) và vị trí <code>2</code> (a<sub>2</sub> = 5) vì nó đều là cặp số lẻ.</p>
+<p><strong>Yêu cầu</strong></p>
+<p>Tìm số nhỏ nhất có thể tạo ra sau khi thực hiện một số lần liên tiếp các phép biến đổi cặp số như trên.</p>
+<p><strong>Dữ liệu</strong></p>
+<p>gồm:</p>
+<ul>
+<li>Dòng đầu tiên chứa <strong>T</strong> là số test cần thực hiện (1 ≤ T ≤ 1000).</li>
+<li><strong>T</strong> dòng tiếp theo mỗi dòng ghi số nguyên <strong>N</strong>.</li>
+<li>Dữ liệu đảm bảo tổng của tất cả số chữ số của <strong>N</strong> không vượt quá <strong>3×10<sup>5</sup></strong>.</li>
+</ul>
+<p><strong>Kết quả</strong></p>
+<p>Ghi ra mỗi dòng tương ứng với giá trị tìm được của đề bài.</p>
+<p><strong>Ví dụ</strong></p>
+<p><strong>INPUT</strong></p>
+<pre><code>3
+152984
+1375
+17940</code></pre>
+<p><strong>OUTPUT</strong></p>
+<pre><code>125849
+1375
+14079</code></pre>
+<p><strong>Giải thích</strong></p>
+<ul>
+<li>Với test số <code>1</code> ta có thể thực hiện thay đổi như sau: đổi vị trí <code>2</code> và <code>3</code>, đổi vị trí <code>4</code> và <code>5</code>, đổi vị trí <code>5</code> và <code>6</code>.</li>
+<li>Với test số <code>2</code> ta không thực hiện thay đổi được vì các vị trí toàn là số lẻ.</li>
+<li>Với test số <code>3</code> thay đổi vị trí <code>3</code> và <code>4</code>, tiếp theo đổi vị trí <code>2</code> và <code>3</code>, tiếp theo đổi vị trí <code>4</code> và <code>5</code>, tiếp theo đổi vị trí <code>3</code> và <code>4</code> được kết quả.</li>
+</ul>
+<p><strong>Ràng buộc</strong></p>
+<ul>
+<li>Có <code>30%</code> test tương ứng <code>30%</code> số điểm có <strong>T = 1, N ≤ 10<sup>6</sup></strong>.</li>
+<li>Có <code>30%</code> test tương ứng <code>30%</code> số điểm có <strong>T ≤ 100</strong> và <strong>N</strong> có độ dài không quá <strong>10<sup>2</sup></strong>.</li>
+<li>Có <code>40%</code> test khác tương ứng <code>40%</code> số điểm có <strong>N</strong> ứng với các trường hợp còn lại.</li>
+</ul>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+string solveOne(const string &amp;s) {
+    string odd, even;
+    for (char ch : s) {
+        if ((ch - '0') % 2 == 1) odd += ch;
+        else even += ch;
+    }
+    // Tron hai day: thu tu tuong doi trong moi day giu nguyen,
+    // moi buoc lay chu so dau nho hon trong hai chu so dau con lai.
+    // (Doi cho chi xay ra giua mot so chan va mot so le lien ke,
+    //  nen cac so le khong bao gio vuot nhau, cac so chan cung vay.)
+    string res;
+    size_t i = 0, j = 0;
+    while (i &lt; odd.size() || j &lt; even.size()) {
+        if (j == even.size()) res += odd[i++];
+        else if (i == odd.size()) res += even[j++];
+        else if (res.empty() &amp;&amp; even[j] == '0') res += odd[i++]; // khong de 0 dung dau
+        else if (odd[i] &lt; even[j]) res += odd[i++];
+        else res += even[j++];
+    }
+    return res;
+}
+
+int main() {
+    freopen("PAIR.INP", "r", stdin);
+    freopen("PAIR.OUT", "w", stdout);
+
+    int T;
+    if (!(cin &gt;&gt; T)) return 0;
+    while (T--) {
+        string s;
+        cin &gt;&gt; s;
+        cout &lt;&lt; solveOne(s) &lt;&lt; '\n';
+    }
+    return 0;
+}</code></pre></div></div></article>
+<!-- 2021-2022 B1 -->
+<article class="prob" data-cat="b1">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2021–2022 · BÀI 1 · 5 ĐIỂM · FILE PIN.*</div>
+<h3>Thuê pin</h3>
+<div class="tags"><span class="tag">Công thức theo ngưỡng</span><span class="tag">Điều kiện if</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> nếu N ≤ 500 thì tiền là X; nếu N &gt; 500 thì tiền là X + (N − 500) × Y. <b>Bẫy:</b> N, X, Y tới 10<sup>9</sup> nên tích (N − 500) × Y tới khoảng 10<sup>18</sup> — phải dùng <code class="inl">long long</code>, dùng <code class="inl">int</code> sẽ tràn ở 10% test cuối.</div>
+<p class="src">Nguồn toàn văn: <a href="https://laptrinh.codemath.vn/contest/hsghungyen2122/all">CodeMath OJ hsghungyen2122</a> (đọc 05/12/2026; giới hạn 1,0 giây, bộ nhớ 1G). Tên file PIN.* theo bảng tổng quan đề 2021–2022.</p>
+<details><summary>Xem nguyên văn đề — Thuê pin</summary><div class="verbatim">
+<p>Vinh vừa mua một chiếc xe ô tô điện thương hiệu VF. Công ty VF đưa ra chính sách thuê pin với mức phí cố định <strong>X</strong> đồng một tháng với mức di chuyển không quá <code>500</code> km. Nếu xe của Vinh di chuyển quá <code>500</code> km trong tháng thì Vinh phải trả thêm số tiền là <strong>Y</strong> đồng trên mỗi km phát sinh thêm.</p>
+<p><strong>Yêu cầu</strong></p>
+<p>Cho biết tháng vừa qua ô tô của Vinh di chuyển với quãng đường <strong>N</strong> km. Hãy xác định số tiền thuê pin mà Vinh phải trả cho công ty trong tháng đó.</p>
+<p><strong>Dữ liệu</strong></p>
+<p>Đọc vào ba số nguyên dương <strong>X, Y, N</strong>. Các số in cách nhau một dấu cách.</p>
+<p><strong>Kết quả</strong></p>
+<p>Ghi ra một số nguyên duy nhất xác định số tiền Vinh phải trả để thuê pin.</p>
+<p><strong>Ví dụ</strong></p>
+<p><strong>Ví dụ 1</strong></p>
+<p><strong>INPUT</strong></p>
+<pre><code>650000 2000 400</code></pre>
+<p><strong>OUTPUT</strong></p>
+<pre><code>650000</code></pre>
+<p><strong>Ví dụ 2</strong></p>
+<p><strong>INPUT</strong></p>
+<pre><code>650000 2000 540</code></pre>
+<p><strong>OUTPUT</strong></p>
+<pre><code>730000</code></pre>
+<p><strong>Giải thích</strong></p>
+<p>Trong ví dụ <code>1</code>: do quãng đường di chuyển của Vinh là <code>400</code> km, chưa đạt tới định mức <code>500</code> km nên số tiền thuê pin của Vinh được tính theo mức cố định là <code>650000</code> đồng.</p>
+<p>Trong ví dụ <code>2</code>: Vinh di chuyển <code>540</code> km, vượt <code>40</code> km so với định mức <code>500</code> km nên Vinh phải trả số tiền là: 650000 + 40 × 2000 = 730000 đồng.</p>
+<p><strong>Ràng buộc</strong></p>
+<ul>
+<li>Có <code>90%</code> test tương ứng <code>90%</code> số điểm có N ≤ 10<sup>3</sup>, X, Y ≤ 10<sup>6</sup>.</li>
+<li>Có <code>10%</code> test tương ứng <code>10%</code> số điểm có N, X, Y ≤ 10<sup>9</sup>.</li>
+</ul>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+int main() {
+    freopen("PIN.INP", "r", stdin);
+    freopen("PIN.OUT", "w", stdout);
+
+    long long X, Y, N;
+    if (!(cin &gt;&gt; X &gt;&gt; Y &gt;&gt; N)) return 0;
+    long long ans = X;
+    if (N &gt; 500) ans += (N - 500) * Y;   // tich toi ~1e18 nen dung long long
+    cout &lt;&lt; ans;
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2021-2022 B2 -->
+<article class="prob" data-cat="b2">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2021–2022 · BÀI 2 · 3 ĐIỂM · FILE FAIL.*</div>
+<h3>Trượt giải</h3>
+<div class="tags"><span class="tag">Duyệt mảng 1 vòng</span><span class="tag">Max có điều kiện</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> duyệt mảng một vòng, giữ lại điểm lớn nhất trong các điểm nhỏ hơn k; nếu mọi thí sinh đều đạt từ k trở lên thì in −1. O(n). <b>Bẫy:</b> “không đoạt giải” là điểm &lt; k (điểm bằng k vẫn đoạt giải); quên trường hợp tất cả đều đoạt giải (−1).</div>
+<p class="src">Nguồn toàn văn: <a href="https://laptrinh.codemath.vn/contest/hsghungyen2122/all">CodeMath OJ hsghungyen2122</a> (đọc 05/12/2026; giới hạn 1,0 giây, bộ nhớ 1G). Tên file FAIL.* theo bảng tổng quan đề 2021–2022.</p>
+<details><summary>Xem nguyên văn đề — Trượt giải</summary><div class="verbatim">
+<p>Kỳ thi chọn Học sinh giỏi năm nay có <strong>n</strong> thí sinh tham gia ở môn Tin học. Sau khi công bố kết quả, thí sinh thứ <strong>i</strong> trong danh sách đạt <strong>a<sub>i</sub></strong> điểm. Ban tổ chức thông báo sẽ trao giải cho các học sinh đạt từ điểm <strong>k</strong> trở lên.</p>
+<p><strong>Yêu cầu</strong></p>
+<p>Hãy xác định điểm số cao nhất của thí sinh không đoạt giải.</p>
+<p><strong>Dữ liệu</strong></p>
+<p>Đọc vào:</p>
+<ul>
+<li>Dòng đầu tiên chứa hai số nguyên dương <strong>n, k</strong> (n ≤ 1000, k ≤ 100).</li>
+<li>Dòng thứ hai chứa <strong>n</strong> số nguyên dương <strong>a<sub>1</sub>, a<sub>2</sub>, ..., a<sub>n</sub></strong> với <strong>a<sub>i</sub></strong> xác định số điểm của thí sinh thứ <strong>i</strong> (a<sub>i</sub> ≤ 100 với i = 1, 2, ..., n).</li>
+</ul>
+<p><strong>Kết quả</strong></p>
+<p>Ghi ra một số nguyên duy nhất là điểm số cao nhất của thí sinh không đoạt giải.</p>
+<p>Trường hợp tất cả các thí sinh đều được xét giải, đưa ra số <code>-1</code>.</p>
+<p><strong>Ví dụ</strong></p>
+<p><strong>Ví dụ 1</strong></p>
+<p><strong>INPUT</strong></p>
+<pre><code>5 8
+6 8 10 3 9</code></pre>
+<p><strong>OUTPUT</strong></p>
+<pre><code>6</code></pre>
+<p><strong>Ví dụ 2</strong></p>
+<p><strong>INPUT</strong></p>
+<pre><code>5 3
+5 3 8 3 10</code></pre>
+<p><strong>OUTPUT</strong></p>
+<pre><code>-1</code></pre>
+<p><strong>Giải thích</strong></p>
+<p>Trong ví dụ <code>1</code>: với k = 8, có <code>2</code> thí sinh không đoạt giải với số điểm là <code>6</code> và <code>3</code>. Nên điểm số cao nhất của thí sinh không đoạt giải là <code>6</code>.</p>
+<p>Trong ví dụ <code>2</code>: với k = 3, tất cả các thí sinh đều có điểm số từ <code>3</code> trở lên, nên tất cả đều được xét giải.</p>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+const int MAXN = 1005;
+long long a[MAXN];   // mang 1 chieu tinh
+
+int main() {
+    freopen("FAIL.INP", "r", stdin);
+    freopen("FAIL.OUT", "w", stdout);
+
+    int n;
+    long long k;
+    if (!(cin &gt;&gt; n &gt;&gt; k)) return 0;
+    for (int i = 0; i &lt; n; ++i) cin &gt;&gt; a[i];
+
+    long long ans = -1;
+    for (int i = 0; i &lt; n; ++i) {
+        if (a[i] &lt; k) ans = max(ans, a[i]);   // khong doat giai la diem &lt; k
+    }
+    cout &lt;&lt; ans;
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2021-2022 B3 -->
+<article class="prob" data-cat="b3 chuoi">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2021–2022 · BÀI 3 · 4 ĐIỂM · FILE CUT.*</div>
+<h3>Cắt xâu</h3>
+<div class="tags"><span class="tag hot">Chuỗi — 100%</span><span class="tag">Greedy</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> duyệt S từ trái sang phải, tham lam “ăn” ngay một lần xuất hiện của P mỗi khi gặp nó. <b>Bẫy:</b> đếm số lần P xuất hiện trong S (3 lần ở ví dụ 2) thì sai — phải đếm số xâu con bằng P rời nhau sau khi cắt (tối đa 2).</div>
+<p class="src">Nguồn đăng lại: <a href="https://www.vietnamson.com/giai-de/hsg9-hung-yen/hsg-9-hung-yen-2021-2022-bai-3-cat-xau.html">Vietnamson — Bài 3 Cắt xâu 2021–2022</a> (đọc 05/12/2026). Tag trên Vietnamson: Tham lam, Xâu kí tự, Trung bình.</p>
+<details><summary>Xem nguyên văn đề — Cắt xâu</summary><div class="verbatim">
+<p>Cho 2 xâu ký tự S, P. Tìm cách cắt xâu S thành các xâu con liên tiếp sao cho trong số các xâu con được tạo ra, số lần xuất hiện của xâu P là nhiều nhất có thể.</p>
+<p><strong>Dữ liệu vào:</strong></p>
+<ul>
+<li>Dòng đầu tiên chứa xâu S độ dài không quá 10<sup>6</sup> ký tự.</li>
+<li>Dòng thứ hai chứa xâu P độ dài không quá 10 ký tự.</li>
+</ul>
+<p>Các ký tự xuất hiện trong 2 xâu S, P đều là các chữ cái latin in thường.</p>
+<p><strong>Kết quả:</strong></p>
+<ul><li>Một số nguyên là số lần xuất hiện nhiều nhất của xâu P trong cách cắt tìm được.</li></ul>
+<p><strong>Ví dụ:</strong></p>
+<table><tr><th>Input</th><th>Output</th><th>Giải thích</th></tr>
+<tr><td><code>hungyenhyhy</code><br><code>h</code></td><td><code>3</code></td><td>Ta cắt xâu S = <strong>h</strong> + ungyen + <strong>h</strong> + y + <strong>h</strong> + y.</td></tr>
+<tr><td><code>mmumumumm</code><br><code>mum</code></td><td><code>2</code></td><td>Ta cắt xâu S = m + <strong>mum</strong> + u + <strong>mum</strong> + m. Trong trường hợp này, xâu P xuất hiện tại 3 vị trí trong S, tuy nhiên khi cắt xâu S chỉ có thể tạo thành tối đa 2 xâu P.</td></tr></table>
+<p><strong>Ràng buộc:</strong></p>
+<ul>
+<li>Có 50% số test tương ứng 50% số điểm có độ dài xâu S không vượt quá 10<sup>3</sup> và xâu P chỉ gồm 1 ký tự.</li>
+<li>Có 30% số test khác tương ứng 30% số điểm có độ dài xâu S không vượt quá 10<sup>3</sup>.</li>
+<li>Có 20% số test còn lại tương ứng 20% số điểm có độ dài xâu S không quá 10<sup>6</sup>.</li>
+</ul>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+int main() {
+    freopen("CUT.INP", "r", stdin);
+    freopen("CUT.OUT", "w", stdout);
+
+    string S, P;
+    if (!getline(cin, S)) return 0;
+    getline(cin, P);
+    if (P.empty()) { cout &lt;&lt; 0; return 0; }
+    long long ans = 0;
+    size_t i = 0;
+    while (i + P.size() &lt;= S.size()) {
+        if (S.compare(i, P.size(), P) == 0) {
+            ++ans;              // cat ngay mot xau con bang P
+            i += P.size();
+        } else {
+            ++i;
+        }
+    }
+    cout &lt;&lt; ans;
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2021-2022 B4 -->
+<article class="prob" data-cat="b4 sang">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2021–2022 · BÀI 4 · 4 ĐIỂM · FILE RICHNUM.*</div>
+<h3>Số phong phú</h3>
+<div class="tags"><span class="tag hot">Sàng / số học — 100%</span><span class="tag">Prefix sum</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> sàng tính tổng các ước (không kể chính nó) tới 10<sup>5</sup>, đánh dấu số phong phú, xây tổng tiền tố <code class="inl">pref</code>; mỗi truy vấn trả lời <code class="inl">pref[R] − pref[L−1]</code> trong O(1). <b>Bẫy:</b> Q tới 10<sup>5</sup> — không tính lại từng truy vấn; “không kể chính nó” khác bài Tổng các ước số.</div>
+<p class="src">Nguồn đăng lại: <a href="https://www.vietnamson.com/giai-de/hsg9-hung-yen/hsg-9-hung-yen-2021-2022-bai-4-so-phong-phu.html?p=57877">Vietnamson — Bài 4 Số phong phú 2021–2022</a> (đọc 05/12/2026).</p>
+<details><summary>Xem nguyên văn đề — Số phong phú</summary><div class="verbatim">
+<p>Trong số học, số phong phú là các số mà tổng các ước số tự nhiên của số đó (không kể chính nó) lớn hơn nó. Ví dụ:</p>
+<ul>
+<li>Số 12 có tổng các ước số (không kể 12) là 1 + 2 + 3 + 4 + 6 = 16 &gt; 12. Do đó 12 là một số phong phú.</li>
+<li>Số 10 có tổng các ước (không kể 10) là 1 + 2 + 5 = 8 &lt; 10 nên 10 không phải là một số phong phú.</li>
+</ul>
+<p><strong>Yêu cầu:</strong> cho Q trường hợp, mỗi trường hợp gồm 2 số nguyên dương L, R (L ≤ R ≤ 10<sup>5</sup>). Với mỗi trường hợp, hãy xác định số lượng số phong phú trong đoạn [L, R].</p>
+<p><strong>Dữ liệu vào:</strong></p>
+<ul>
+<li>Dòng đầu tiên chứa số nguyên dương Q xác định số trường hợp.</li>
+<li>Q dòng tiếp theo, dòng thứ i chứa 2 số nguyên dương L, R xác định yêu cầu trường hợp thứ i.</li>
+</ul>
+<p><strong>Kết quả:</strong></p>
+<ul><li>Gồm Q dòng, dòng thứ i là một số nguyên xác định số lượng số phong phú nằm trong đoạn [L, R] tương ứng yêu cầu trường hợp thứ i trong dữ liệu vào.</li></ul>
+<p><strong>Ví dụ:</strong></p>
+<table><tr><th>Input</th><th>Output</th><th>Giải thích</th></tr>
+<tr><td><code>1</code><br><code>1 20</code></td><td><code>3</code></td><td>Có 1 trường hợp với L = 1, R = 20, các số phong phú là 12, 18, 20.</td></tr>
+<tr><td><code>2</code><br><code>7 10</code><br><code>20 25</code></td><td><code>0</code><br><code>2</code></td><td>Trường hợp 1: L = 7, R = 10. Các số 7, 8, 9, 10 đều không phải là số phong phú. Trường hợp 2: L = 20, R = 25. Có 2 số phong phú là 20, 24.</td></tr></table>
+<p><strong>Ràng buộc:</strong></p>
+<ul>
+<li>40% số test tương ứng 40% số điểm có Q = 1; 0 &lt; L ≤ R ≤ 10<sup>3</sup>.</li>
+<li>20% số test khác tương ứng 20% số điểm có Q = 1; 0 &lt; L ≤ R ≤ 10<sup>5</sup>.</li>
+<li>20% số test khác tương ứng 20% số điểm có 1 &lt; Q ≤ 100; 0 &lt; L ≤ R ≤ 10<sup>5</sup>.</li>
+<li>20% số test còn lại tương ứng 20% số điểm có 1 &lt; Q ≤ 10<sup>5</sup>; 0 &lt; L ≤ R ≤ 10<sup>5</sup>.</li>
+</ul>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+const int MAXQ = 100005;
+const int MAXN = 100005;
+int Larr[MAXQ];     // mang 1 chieu tinh
+int Rarr[MAXQ];     // mang 1 chieu tinh
+int properArr[MAXN]; // mang 1 chieu tinh: tong uoc khong ke chinh no
+int pref[MAXN];     // mang 1 chieu tinh: tong tien to
+
+int main() {
+    freopen("RICHNUM.INP", "r", stdin);
+    freopen("RICHNUM.OUT", "w", stdout);
+
+    int Q;
+    if (!(cin &gt;&gt; Q)) return 0;
+    int mx = 0;
+    for (int i = 0; i &lt; Q; ++i) {
+        cin &gt;&gt; Larr[i] &gt;&gt; Rarr[i];
+        mx = max(mx, Rarr[i]);
+    }
+    // Sang tinh tong cac uoc khong ke chinh no
+    for (int i = 1; i &lt;= mx; ++i)
+        for (int j = 2 * i; j &lt;= mx; j += i)
+            properArr[j] += i;
+    for (int i = 1; i &lt;= mx; ++i)
+        pref[i] = pref[i - 1] + (properArr[i] &gt; i ? 1 : 0);
+    for (int i = 0; i &lt; Q; ++i)
+        cout &lt;&lt; pref[Rarr[i]] - pref[Larr[i] - 1] &lt;&lt; '\n';
+    return 0;
+}</code></pre></div></div></article>
+
+<!-- 2021-2022 B5 -->
+<article class="prob" data-cat="b5 sort">
+<div class="prob-head"><div class="meta">HƯNG YÊN · 2021–2022 · BÀI 5 · 4 ĐIỂM · FILE POST.*</div>
+<h3>Tìm vị trí</h3>
+<div class="tags"><span class="tag hot">Sort — 100%</span><span class="tag">Prefix sum</span></div></div>
+<div class="tech"><b>Kỹ thuật:</b> sắp xếp các x<sub>i</sub> (giữ lại chỉ số gốc), xây tổng tiền tố; tổng khoảng cách tới điểm thứ k tính bằng công thức tiền tố trong O(1) mỗi điểm. <b>Bẫy lớn nhất:</b> phải in kết quả theo thứ tự vào ban đầu (ví dụ 2: vào <code class="inl">5 3 1 6</code> → ra <code class="inl">7 7 11 9</code>); P<sub>i</sub> tới 10<sup>11</sup> nên dùng <code class="inl">long long</code>.</div>
+<p class="src">Nguồn đăng lại: <a href="https://www.vietnamson.com/giai-de/hsg9-hung-yen/hsg-9-hung-yen-2021-2022-bai-5-tim-vi-tri.html?p=57878">Vietnamson — Bài 5 Tìm vị trí 2021–2022</a> (đọc 05/12/2026). Chữ “ABC Expres” giữ nguyên như nguồn.</p>
+<details><summary>Xem nguyên văn đề — Tìm vị trí</summary><div class="verbatim">
+<p>Gần đường cao tốc (coi như một đường thẳng nằm ngang) có N ngôi làng. Từ ngôi làng thứ i, người ta làm một con đường dân sinh nối tới điểm x<sub>i</sub> trên đường cao tốc. Do các con đường dân sinh này có độ dài không đáng kể nên người ta tính khoảng cách di chuyển giữa ngôi làng thứ i và ngôi làng thứ j là |x<sub>i</sub> − x<sub>j</sub>|. Công ty vận chuyển ABC Expres đang nghiên cứu khảo sát để đặt một bưu cục tại một ngôi làng nào đó trong số các ngôi làng trên. Phương án thứ i, bưu cục sẽ được đặt tại ngôi làng thứ i với tổng khoảng cách từ các ngôi làng khác là:</p>
+<p>P<sub>i</sub> = |x<sub>1</sub> − x<sub>i</sub>| + |x<sub>2</sub> − x<sub>i</sub>| + |x<sub>3</sub> − x<sub>i</sub>| + ⋯ + |x<sub>N</sub> − x<sub>i</sub>|</p>
+<p><strong>Yêu cầu:</strong> Hãy viết chương trình xác định tổng khoảng cách tất cả các ngôi làng tới bưu cục được chọn trong từng phương án.</p>
+<p><strong>Dữ liệu vào:</strong></p>
+<ul>
+<li>Dòng đầu tiên chứa số nguyên dương N (N ≤ 10<sup>5</sup>).</li>
+<li>Dòng thứ hai chứa N số nguyên dương x<sub>1</sub>, x<sub>2</sub>, …, x<sub>N</sub> (x<sub>i</sub> ≤ 10<sup>6</sup> với ∀ i = 1, 2, …, N).</li>
+</ul>
+<p><strong>Kết quả:</strong></p>
+<ul><li>Gồm N số nguyên theo thứ tự P<sub>1</sub>, P<sub>2</sub>, P<sub>3</sub>, …, P<sub>N</sub>. Các số được đưa ra cách nhau một dấu cách.</li></ul>
+<p><strong>Ví dụ:</strong></p>
+<table><tr><th>Input</th><th>Output</th><th>Giải thích</th></tr>
+<tr><td><code>4</code><br><code>1 2 2 5</code></td><td><code>6 4 4 10</code></td><td>P<sub>1</sub> = |1−1| + |2−1| + |2−1| + |5−1| = 6; P<sub>2</sub> = |1−2| + |2−2| + |2−2| + |5−2| = 4; P<sub>3</sub> = |1−2| + |2−2| + |2−2| + |5−2| = 4; P<sub>4</sub> = |1−5| + |2−5| + |2−5| + |5−5| = 10.</td></tr>
+<tr><td><code>4</code><br><code>5 3 1 6</code></td><td><code>7 7 11 9</code></td><td></td></tr></table>
+<p><strong>Ràng buộc:</strong></p>
+<ul>
+<li>Có 40% test tương ứng 40% số điểm có N ≤ 10<sup>3</sup>; x<sub>1</sub> ≤ x<sub>2</sub> ≤ ⋯ ≤ x<sub>N</sub> ≤ 10<sup>2</sup>.</li>
+<li>Có 20% test khác tương ứng 20% số điểm có N ≤ 10<sup>5</sup>; x<sub>1</sub> ≤ x<sub>2</sub> ≤ ⋯ ≤ x<sub>N</sub> ≤ 10<sup>2</sup>.</li>
+<li>Có 20% test khác tương ứng 20% số điểm có N ≤ 10<sup>5</sup>; x<sub>1</sub> ≤ x<sub>2</sub> ≤ ⋯ ≤ x<sub>N</sub> ≤ 10<sup>6</sup>.</li>
+<li>Có 20% test còn lại tương ứng 20% số điểm không có ràng buộc gì thêm.</li>
+</ul>
+</div></details><div class="code-wrap"><button class="code-btn" type="button" aria-expanded="false">Code mẫu (C++)</button><div class="code-panel" hidden><div class="code-tools"><button class="copy-btn" type="button">Sao chép code</button></div><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+using int64 = long long;
+
+struct Node {
+    int64 val;
+    int id;
+};
+
+const int MAXN = 100005;
+Node a[MAXN];        // mang 1 chieu tinh (da sap xep)
+int64 pref[MAXN + 1]; // mang 1 chieu tinh: tong tien to
+int64 ansArr[MAXN];   // mang 1 chieu tinh: dap an theo thu tu goc
+
+bool cmpNode(const Node &amp;x, const Node &amp;y) {
+    return x.val &lt; y.val;
+}
+
+int main() {
+    freopen("POST.INP", "r", stdin);
+    freopen("POST.OUT", "w", stdout);
+
+    int n;
+    if (!(cin &gt;&gt; n)) return 0;
+    for (int i = 0; i &lt; n; ++i) {
+        cin &gt;&gt; a[i].val;
+        a[i].id = i;          // nho vi tri goc
+    }
+    sort(a, a + n, cmpNode);
+    for (int i = 0; i &lt; n; ++i) pref[i + 1] = pref[i] + a[i].val;
+
+    for (int k = 0; k &lt; n; ++k) {
+        int64 x = a[k].val;
+        int64 left = x * k - pref[k];
+        int64 right = (pref[n] - pref[k + 1]) - x * (n - 1 - k);
+        ansArr[a[k].id] = left + right;
+    }
+    for (int i = 0; i &lt; n; ++i) {
+        if (i) cout &lt;&lt; ' ';
+        cout &lt;&lt; ansArr[i];
+    }
+    return 0;
+}</code></pre></div></div></article>
+</div>
+
+<h2>Từng dạng — ý tưởng &amp; template C++</h2>
+<p class="sub">Mỗi dạng chỉ cần học một template và nhớ một bẫy chính. Mọi template dưới đây đều dùng <code class="inl">freopen(...)</code> và mảng 1 chiều tĩnh khai báo toàn cục, không dùng <code class="inl">vector</code> — nhớ đổi <code class="inl">BAI</code> thành đúng tên file của bài. Ví dụ tỉnh khác chỉ là tham chiếu phụ, không thay thế thống kê Hưng Yên.</p>
+
+<div class="card"><h3>1 · Xử lý chuỗi — 4/4 đề (Bài 3 cả 4 năm)</h3>
+<p>Dạng con ở Hưng Yên: tách đoạn chữ số liên tiếp (Đếm số trong xâu, Bia đá Xích Đằng); đếm từ (Đếm từ); cắt xâu đếm mẫu (Cắt xâu); sắp xếp chữ số trong xâu (Cặp số chẵn lẻ). Hầu hết giải được bằng một vòng lặp + vài biến trạng thái “đang ở trong đoạn nào”.</p>
+<pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+int main() {
+    freopen("BAI.INP", "r", stdin);   // doi BAI thanh ten file cua bai, vi du BIA, DEMSO...
+    freopen("BAI.OUT", "w", stdout);
+    string s;
+    if (!getline(cin, s)) return 0;
+    // duyệt và cắt thành các đoạn chữ số liên tiếp
+    for (size_t i = 0; i &lt; s.size(); ) {
+        if (!isdigit((unsigned char)s[i])) { ++i; continue; }
+        size_t j = i;
+        while (j &lt; s.size() &amp;&amp; isdigit((unsigned char)s[j])) ++j;
+        string num = s.substr(i, j - i);   // một "số" trong xâu
+        // ... xử lý num: bỏ số 0 ở đầu, kiểm tra đối xứng, đếm tần suất ...
+        i = j;
+    }
+}</code></pre>
+<p><strong>Bẫy:</strong> xâu có dấu cách phải dùng <code class="inl">getline</code>; số rất lớn không chuyển sang <code class="inl">long long</code> mà so sánh theo độ dài rồi từ điển; “0012” = 12 và 0 không phải số nguyên dương.</p></div>
+
+<div class="card"><h3>2 · Số học / sàng + đếm trên đoạn — 4/4 đề</h3>
+<p>Giới hạn tới 10<sup>5</sup>–10<sup>6</sup> và nhiều truy vấn → tiền tính một lần bằng sàng, mỗi truy vấn O(1). Đoạn hẹp tới 10<sup>12</sup> (R − L ≤ 2×10<sup>6</sup>) → sàng đoạn. Số thỏa mãn rất ít → sinh trực tiếp bằng DFS.</p>
+<pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+const int MAXN = 1000000;
+int sumDiv[MAXN + 1];      // mang 1 chieu tinh: tong uoc (ke ca chinh no)
+int prefArr[MAXN + 1];     // mang 1 chieu tinh: tong tien to so phong phu
+
+int main() {
+    freopen("BAI.INP", "r", stdin);
+    freopen("BAI.OUT", "w", stdout);
+    // Sang tong uoc: cong i vao tong uoc cua moi boi so cua i
+    for (int i = 1; i &lt;= MAXN; ++i)
+        for (int j = i; j &lt;= MAXN; j += i)
+            sumDiv[j] += i;
+    // So phong phu: tong uoc khong ke chinh no = sumDiv[i] - i; phong phu khi &gt; i
+    for (int i = 1; i &lt;= MAXN; ++i)
+        prefArr[i] = prefArr[i - 1] + (sumDiv[i] - i &gt; i ? 1 : 0);
+    // Truy van [L, R]: prefArr[R] - prefArr[L - 1]
+    return 0;
+}</code></pre>
+<pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+const int MAXL = 1000000;
+int primes[80000];             // mang 1 chieu tinh: cac so nguyen to &lt;= MAXL
+bool is_composite[MAXL + 1];   // mang 1 chieu tinh: danh dau hop so
+int pcnt = 0;
+
+int main() {
+    freopen("BAI.INP", "r", stdin);
+    freopen("BAI.OUT", "w", stdout);
+    // Sang Eratosthenes: lay cac so nguyen to toi MAXL
+    for (int i = 2; i &lt;= MAXL; ++i) if (!is_composite[i]) {
+        primes[pcnt++] = i;
+        if ((long long)i * i &lt;= MAXL)
+            for (long long j = 1LL * i * i; j &lt;= MAXL; j += i) is_composite[(int)j] = true;
+    }
+    // Sau sang: primes[0..pcnt-1] la cac so nguyen to,
+    // is_composite[x] cho biet x co phai hop so hay khong
+    return 0;
+}</code></pre>
+<p><strong>Bẫy:</strong> phân biệt “tổng ước kể cả chính nó” (Tổng các ước số) với “không kể chính nó” (Số phong phú); số Tam Tài là tích <strong>đúng 3 số nguyên tố khác nhau</strong> (50 = 2×5×5 và 24 = 2×2×2×3 đều không được).</p></div>
+
+<div class="card"><h3>3 · Sắp xếp + prefix sum — sort 4/4 đề, prefix sum 1/4 đề</h3>
+<p>Nhiều bài “tổng khoảng cách / tổng trên đoạn” trở nên đơn giản sau khi sắp xếp + xây tổng tiền tố. Với dãy đã sắp, tổng |b[i] − b[k]| tính được trong O(1) từ tiền tố hai phía.</p>
+<pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+const int MAXN = 100005;
+long long a[MAXN];          // mang 1 chieu tinh
+long long pref[MAXN + 1];   // mang 1 chieu tinh: tong tien to
+
+int main() {
+    freopen("BAI.INP", "r", stdin);
+    freopen("BAI.OUT", "w", stdout);
+    int n;
+    cin &gt;&gt; n;
+    for (int i = 0; i &lt; n; ++i) cin &gt;&gt; a[i];
+    sort(a, a + n);
+    for (int i = 0; i &lt; n; ++i) pref[i + 1] = pref[i] + a[i];
+    // tổng các phần tử trong [l, r] = pref[r+1] - pref[l];
+    return 0;
+}</code></pre>
+<p><strong>Bẫy:</strong> Tìm vị trí phải in theo thứ tự vào ban đầu — giữ lại chỉ số gốc khi sắp xếp; tổng tới 10<sup>11</sup> nên dùng <code class="inl">long long</code>; hai vòng lặp O(N²) sẽ quá thời gian với N = 10<sup>5</sup>.</p></div>
+
+<div class="card"><h3>4 · Two pointers / binary search trên mảng đã sắp — 2/4 đề</h3>
+<pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+const int MAXN = 200005;
+long long A[MAXN];   // mang 1 chieu tinh
+long long B[MAXN];   // mang 1 chieu tinh
+
+int main() {
+    freopen("BAI.INP", "r", stdin);
+    freopen("BAI.OUT", "w", stdout);
+    int m, n;
+    cin &gt;&gt; m &gt;&gt; n;
+    for (int i = 0; i &lt; m; ++i) cin &gt;&gt; A[i];
+    for (int i = 0; i &lt; n; ++i) cin &gt;&gt; B[i];
+    sort(A, A + m);
+    sort(B, B + n);
+    long long ans = LLONG_MAX;
+    for (int i = 0; i &lt; m; ++i) {
+        long long x = A[i];
+        long long *it = lower_bound(B, B + n, x);
+        if (it != B + n) ans = min(ans, llabs(*it - x));
+        if (it != B) { --it; ans = min(ans, llabs(*it - x)); }
+    }
+    cout &lt;&lt; ans;
+    return 0;
+}</code></pre>
+<p><strong>Bẫy:</strong> quên xét phần tử ngay trước <code class="inl">lower_bound</code> sẽ sai; so sánh từng cặp m × n là quá thời gian.</p></div>
+
+<div class="card"><h3>5 · Binary search trên đáp án — 1/4 đề, đang nổi lên</h3>
+<p>Khi bài hỏi “nhỏ nhất / ít nhất bao nhiêu để đạt X” và tính chất đơn điệu đúng (đủ gỗ ở ngày d thì mọi ngày sau cũng đủ), viết hàm <code class="inl">check(d)</code> rồi chặt nhị phân. Tham chiếu tỉnh khác: Hà Nội 2025–2026 Bài 5 Bắn súng (<a href="https://www.lqdoj.edu.vn/problem/26hsg9hno5">26hsg9hno5</a>), Cần Thơ Bài 5 Tiết kiệm (<a href="https://www.lqdoj.edu.vn/problem/26hsg9cth5">26hsg9cth5</a>).</p>
+<pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+const int MAXN = 100005;
+long long a[MAXN];   // mang 1 chieu tinh: du lieu doc vao mang nay
+int n;
+
+bool check(long long d) { /* đủ điều kiện? dùng __int128 khi cộng */ }
+
+int main() {
+    freopen("BAI.INP", "r", stdin);
+    freopen("BAI.OUT", "w", stdout);
+    // doc du lieu vao mang a[0..n-1] o day ...
+    long long lo = 0, hi = 4e18;               // hi: chắc chắn đủ
+    while (lo &lt; hi) {
+        long long mid = lo + (hi - lo) / 2;
+        if (check(mid)) hi = mid; else lo = mid + 1;
+    }
+    cout &lt;&lt; lo;
+    return 0;
+}</code></pre>
+<p><strong>Bẫy:</strong> tổng gỗ vượt 64-bit → cộng bằng <code class="inl">__int128</code>; dùng <code class="inl">lo + (hi-lo)/2</code> tránh tràn mid; đừng quên trường hợp ngày 0 đã đủ → đáp án 0.</p></div>
+
+<div class="card"><h3>6 · Greedy + sắp xếp — 2/4 đề (ý tưởng chính)</h3>
+<p>Dấu hiệu: bài hỏi “nhiều nhất / ít nhất / nhỏ nhất” và việc chọn ở bước hiện tại không làm hỏng tương lai. Ví dụ: Cắt xâu (lấy ngay lần xuất hiện của P khi gặp); Cặp số chẵn lẻ (sắp xếp tăng dần trong từng đoạn xen kẽ chẵn–lẻ). <strong>Bẫy:</strong> tham lam sai là mất điểm toàn bài — tự kiểm chứng bằng phản ví dụ nhỏ trước khi code; với Cặp số chẵn lẻ, bẫy là chữ số 0 ở đầu.</p></div>
+
+<div class="card"><h3>7 · Quy hoạch động (DP) — 0/4 đề Hưng Yên, rất hay ra ở tỉnh khác</h3>
+<p>Chỉ học 2 mẫu vừa sức: <strong>DP 1D / knapsack 0/1</strong> — <code class="inl">dp[j] = max(dp[j], dp[j − w] + v)</code>; và <strong>DP chia dãy</strong> (Ninh Bình 2025–2026 Bài 4 Chia dãy — <a href="https://www.lqdoj.edu.vn/problem/26hsg9nbi4">26hsg9nbi4</a>, DP + prefix sum + hash map). Tham chiếu thêm: Lào Cai Bài 5 đặt sân Pickleball (<a href="https://www.lqdoj.edu.vn/problem/26hsg9lca5">26hsg9lca5</a> — weighted interval scheduling). <strong>Bẫy:</strong> DP 2 chiều với n = 10<sup>5</sup> sẽ nổ bộ nhớ; luôn xác định “trạng thái là gì, chuyển thế nào, đáp án ở ô nào” trước khi code.</p></div>
+
+<div class="card"><h3>8 · Đồ thị / BFS–DFS và dạng khác — 0/4 đề Hưng Yên</h3>
+<p>Chưa xuất hiện ở Bài 3/4/5 Hưng Yên trong 4 đề đã xác minh; ở tỉnh khác cũng hiếm ở khối THCS. Chỉ cần biết BFS trên lưới (hàng đợi, 4 hướng) ở mức đọc hiểu, không ưu tiên ôn sâu. Chuỗi nâng cao (hashing, Manacher) cũng chưa ra ở Hưng Yên — Bài 3 Hưng Yên vẫn ở mức duyệt xâu cơ bản.</p></div>
+
+<h2>7 bẫy lấy đi nhiều điểm nhất</h2>
+<div class="card"><ul class="trap-list">
+<li><strong>Tràn số 64-bit:</strong> Khu rừng phi lao (tổng gỗ → <code class="inl">__int128</code>); Tìm vị trí (P<sub>i</sub> tới 10<sup>11</sup> → <code class="inl">long long</code>); Mã số Phố Hiến, Số siêu nguyên tố (R tới 10<sup>12</sup>). Cứ thấy giới hạn ≥ 10<sup>9</sup> là dùng <code class="inl">long long</code>.</li>
+<li><strong>Giới hạn 10<sup>18</sup>:</strong> Bia đá Xích Đằng subtask 3 — số rất lớn, so sánh bằng xâu, không chuyển sang số.</li>
+<li><strong>Time limit 1 giây/test:</strong> O(N²) với N = 10<sup>5</sup> hoặc O(Q × √N) với Q = 10<sup>6</sup> đều quá giờ — phải tiền tính/sàng hoặc O(N log N).</li>
+<li><strong>Đọc input:</strong> đầu <code class="inl">main()</code> luôn mở file bằng <code class="inl">freopen("TENBAI.INP", "r", stdin); freopen("TENBAI.OUT", "w", stdout);</code> đúng tên file của bài — quên hoặc sai tên file là 0 điểm; xâu có dấu cách → <code class="inl">getline</code>.</li>
+<li><strong>Thứ tự xuất:</strong> Tìm vị trí in theo thứ tự vào; Mã số Phố Hiến không có số Tam Tài thì chỉ in <code class="inl">0</code>.</li>
+<li><strong>Đọc kỹ định nghĩa:</strong> “tổng ước kể cả chính nó” ≠ “không kể chính nó”; “số lần P xuất hiện trong S” ≠ “số xâu con bằng P sau khi cắt”; 0 không tính là số nguyên dương.</li>
+<li><strong>Subtask là điểm từng phần:</strong> code lời giải đúng cho subtask nhỏ trước (ăn chắc 30–50% điểm bài), rồi mới tối ưu.</li>
+</ul></div>
+
+<h2>Chiến lược 5 ngày — tập trung subtask</h2>
+<p class="sub">Đề Hưng Yên: 150 phút, 20 điểm, 5 bài. Bài 1–2 dễ, Bài 3–5 quyết định giải. Mọi bài đều chia subtask rõ ràng.</p>
+<div class="card">
+<div class="day"><b>Ngày 1</b><div><strong>Nền tảng + chuỗi (Bài 3)</strong><p><code class="inl">freopen</code> mở file <code class="inl">.INP/.OUT</code>, mảng 1 chiều tĩnh, <code class="inl">getline</code>, duyệt xâu, tách đoạn chữ số, đếm từ, kiểm tra đối xứng, so sánh số lớn bằng xâu. Luyện: Đếm từ, Đếm số trong xâu, Bia đá Xích Đằng (subtask 1–2 trước).</p></div></div>
+<div class="day"><b>Ngày 2</b><div><strong>Sàng + số học</strong><p>Sàng Eratosthenes, sàng tổng ước, tiền tố, kiểm tra nguyên tố bằng thử chia tới căn. Luyện: Số phong phú, Tổng các ước số.</p></div></div>
+<div class="day"><b>Ngày 3</b><div><strong>Sắp xếp + prefix sum + two pointers</strong><p><code class="inl">sort</code>, <code class="inl">lower_bound</code>, tổng tiền tố, công thức tổng khoảng cách. Luyện: Tìm vị trí (nhớ in theo thứ tự gốc), Chênh lệch nhỏ nhất.</p></div></div>
+<div class="day"><b>Ngày 4</b><div><strong>Binary search trên đáp án + greedy</strong><p>Hàm <code class="inl">check()</code> đơn điệu rồi chặt nhị phân; <code class="inl">__int128</code> khi cộng. Luyện: Khu rừng phi lao, Cắt xâu, Cặp số chẵn lẻ.</p></div></div>
+<div class="day" style="border-bottom:none"><b>Ngày 5</b><div><strong>Tổng ôn + thi thử</strong><p>Làm lại 1 đề Hưng Yên trọn 150 phút trên CodeMath (khuyên dùng đề 2023–2024 vì vừa sức nhất, rồi 2024–2025). Trong phòng thi: đọc hết 5 bài trước (10 phút); làm Bài 1–2, rồi Bài 3; Bài 4/5 code subtask nhỏ trước.</p></div></div>
+</div>
+
+<h2>Link luyện tập đã xác minh</h2>
+<div class="card">
+<h3 style="margin-top:0">Đề Hưng Yên nguyên đề</h3>
+<ul>
+<li><a href="https://laptrinh.codemath.vn/contest/hsghungyen2122/all">CodeMath — Hưng Yên 2021–2022 (đủ 5 bài)</a></li>
+<li><a href="https://laptrinh.codemath.vn/contest/hsghungyen2324/all">CodeMath — Hưng Yên 2023–2024 (đủ 5 bài)</a></li>
+<li><a href="https://laptrinh.codemath.vn/contest/hsghungyen2425/all">CodeMath — Hưng Yên 2024–2025 (đủ 5 bài)</a></li>
+<li><a href="https://bumbii.tech/hoc-sinh-gioi/thcs/2024-2025/hung-yen/">Bumbii — Hưng Yên 2024–2025 (đề + hướng dẫn)</a></li>
+<li><a href="https://bumbii.tech/hoc-sinh-gioi/thcs/2025-2026/hung-yen/">Bumbii — Hưng Yên 2025–2026 (đề + hướng dẫn)</a></li>
+</ul>
+<h3>Bài theo dạng trên LQDOJ</h3>
+<ul>
+<li>Binary search trên đáp án: <a href="https://www.lqdoj.edu.vn/problem/26hsg9hye4">26hsg9hye4</a> (Khu rừng phi lao) · <a href="https://www.lqdoj.edu.vn/problem/26hsg9hno5">26hsg9hno5</a> (Hà Nội — Bắn súng)</li>
+<li>Segmented sieve: <a href="https://www.lqdoj.edu.vn/problem/26hsg9hye5">26hsg9hye5</a> (Mã số Phố Hiến) · Sieve + prefix: <a href="https://www.lqdoj.edu.vn/problem/26hsg9kho4">26hsg9kho4</a> (Khánh Hòa)</li>
+<li>Prefix sum + two pointers: <a href="https://www.lqdoj.edu.vn/problem/26hsg9hno4">26hsg9hno4</a> (Hà Nội — Xóa đoạn) · Two pointers: <a href="https://www.lqdoj.edu.vn/problem/26hsg9bni4">26hsg9bni4</a> (Bắc Ninh — Xa nhất)</li>
+<li>DP: <a href="https://www.lqdoj.edu.vn/problem/26hsg9nbi4">26hsg9nbi4</a> (Ninh Bình — Chia dãy) · <a href="https://www.lqdoj.edu.vn/problem/26hsg9nbi5">26hsg9nbi5</a> (DP chữ số) · <a href="https://www.lqdoj.edu.vn/problem/26hsg9lca5">26hsg9lca5</a> (Lào Cai — Pickleball)</li>
+</ul>
+</div>
+
+<footer>
+<p><strong>Phạm vi &amp; hạn chế:</strong> thống kê tần suất tính trên Bài 3/4/5 của 4 đề Hưng Yên đã xác minh (2021–2022, 2023–2024, 2024–2025, 2025–2026); nguyên văn Bài 1 và Bài 2 lấy từ cùng các bản đăng lại đó — Bumbii (2025–2026) và CodeMath OJ (2021–2022, 2023–2024, 2024–2025), đọc 05/12/2026. Các năm 2022–2023, 2020–2021, 2019–2020, 2018–2019, 2017–2018, 2016–2017, 2015–2016 chưa tìm được bản đề cấp tỉnh — không suy ra tên bài hay dạng bài cho các năm này. Nguyên văn là theo bản đăng lại trên Bumbii, CodeMath OJ, Vietnamson (đọc 05/12/2026), không phải PDF gốc của Sở; lũy thừa trong bản Bumbii hiển thị dạng phẳng (ví dụ “105”) được viết lại dạng 10<sup>5</sup> cho đúng nghĩa toán học, nội dung chữ giữ nguyên. Tên file Bài 3 năm 2023–2024: ảnh đề chính thức ghi <code>COUNTRY.*</code>, trang tổng hợp dethi-cjoc ghi “counthy” — trang này lấy <code>COUNTRY.*</code> theo ảnh đề. Cấu trúc đề 2026–2027 (thông báo Sở GD&amp;ĐT Hưng Yên ngày 15/10/2026): 150 phút, thang 20 điểm, Tin học làm bài trên máy bằng Pascal/C++/Python, định hướng 40% thông hiểu – 60% vận dụng — mới thấy qua tóm tắt, chưa đọc toàn văn phụ lục môn Tin.</p>
+</footer>
+</div>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.fbtn');
+  var probs=document.querySelectorAll('.prob');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('active')});
+      b.classList.add('active');
+      var f=b.getAttribute('data-f');
+      probs.forEach(function(p){
+        var cats=(p.getAttribute('data-cat')||'').split(' ');
+        if(f==='all'||cats.indexOf(f)>=0){p.classList.remove('hidden')}else{p.classList.add('hidden')}
+      });
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('.code-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var panel=btn.nextElementSibling;
+      if(panel.hasAttribute('hidden')){
+        panel.removeAttribute('hidden');
+        btn.setAttribute('aria-expanded','true');
+        btn.textContent='Ẩn code mẫu';
+      }else{
+        panel.setAttribute('hidden','');
+        btn.setAttribute('aria-expanded','false');
+        btn.textContent='Code mẫu (C++)';
+      }
+    });
+  });
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var code=btn.closest('.code-panel').querySelector('pre code').textContent;
+      function done(){btn.textContent='Đã chép ✓';setTimeout(function(){btn.textContent='Sao chép code';},1600);}
+      function fallback(){
+        var ta=document.createElement('textarea');
+        ta.value=code;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){}
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(code).then(done).catch(fallback);
+      }else{fallback();}
+    });
+  });
+})();
+</script>
+</body>
+</html>
